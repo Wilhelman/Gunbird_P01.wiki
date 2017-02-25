@@ -3,6 +3,7 @@ Similar games: Sengoku Ace and Strikers 1945 (by Psikio). Parodius, Aero Fighter
 Genre: vertical shoot’em up. 
 
 **Technical specifications**
+
 Gunbird was released first for the Arcade System Psikyo 1st Generation (launched in 1993). This arcade system board was created by the same Psikyo developer to be placed at video arcades. The system was formed by the following electronic components:
 Processor: Motorolla 68EC020 + PIC16C57 (optional microcontroller). 
 Audio: 
