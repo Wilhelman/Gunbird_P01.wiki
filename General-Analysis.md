@@ -1,6 +1,7 @@
 **About the game**
 
 Similar games: Sengoku Ace and Strikers 1945 (by Psikio). Parodius, Aero Fighters, Shikigami no Shiro.
+
 Genre: vertical shoot’em up. 
 
 **Technical specifications**
