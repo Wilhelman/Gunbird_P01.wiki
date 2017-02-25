@@ -11,8 +11,7 @@ Processor: Motorolla 68EC020 + PIC16C57 (optional microcontroller).
 
 Audio: 
 
-Microprocessor of 8 bits Zilog Z80 
-
+- Microprocessor of 8 bits Zilog Z80 
 - Eight-channel four-operator sound chip Yamaha YM2151 or LZ8420M (Z80 core) + YMF286-K
 - Sound chip UPD7759C
 - Konami Chip 007232
