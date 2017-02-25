@@ -13,9 +13,9 @@ Audio:
 
 Microprocessor of 8 bits Zilog Z80 
 
-•	Eight-channel four-operator sound chip Yamaha YM2151 or LZ8420M (Z80 core) + YMF286-K
-•	Sound chip UPD7759C
-•	Konami Chip 007232
+- Eight-channel four-operator sound chip Yamaha YM2151 or LZ8420M (Z80 core) + YMF286-K
+- Sound chip UPD7759C
+- Konami Chip 007232
 
 Custom chips: PS2001B, PS3103, PS3204, PS3305
 
