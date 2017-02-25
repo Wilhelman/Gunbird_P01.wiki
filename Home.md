@@ -11,7 +11,7 @@ The objective of the game is to obtain the four shards of a magic mirror in orde
 
 There a total of seven levels. The four shards of the mirror are obtained in the first four levels and the wish is made once the player has completed three extra levels. In the end of each level you’ll have one boss to beat and a piece of the main plot is revealed.
 
-![Gunbird_gameplay](http://shmups.com/reviews/gunbird/gun30.png)
+![Gunbird_gameplay01](http://shmups.com/reviews/gunbird/gun30.png)    ![Gunbird_gameplay02](http://shmups.com/reviews/gunbird/gun10.png)    ![Gunbird_gameplay03](http://shmups.com/reviews/gunbird/gun03.png)    ![Gunbird_gameplay04](http://shmups.com/reviews/gunbird/gun14.png)
 
 ***
 ## Members
