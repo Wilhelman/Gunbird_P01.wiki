@@ -5,9 +5,8 @@
 Gunbird was a game published and developed by Psikyo. It was released in 1994 for arcades but it didn’t arrived to U.S. until March 2003 with the name of Mobile Light Force. The game belongs to the vertically scrolling shoot'em up genre and has both single-player and two-player cooperative modes.
 
 Since its release the game has been published in different kind of platforms such as Sega Saturn, PlayStation and Steam among others. Later on Gunbird 2 was published in 1998 followed by a Gunbird Special Edition released in 2004-05.  
-The game allows you to choose between five different characters, each one with its own skills and powers.
 
-The objective of the game is to obtain the four shards of a magic mirror in order to get a wish once they are all assembled. They will fight against The Trump (a group of three pirates) for the fragments of the mirror.
+The game allows you to choose between five different characters, each one with its own skills and powers. The objective of the game is to obtain the four shards of a magic mirror in order to get a wish once they are all assembled. They will fight against The Trump (a group of three pirates) for the fragments of the mirror.
 
 There a total of seven levels. The four shards of the mirror are obtained in the first four levels and the wish is made once the player has completed three extra levels. In the end of each level you’ll have one boss to beat and a piece of the main plot is revealed.
 
