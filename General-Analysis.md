@@ -25,3 +25,6 @@ Custom chips: PS2001B, PS3103, PS3204, PS3305
 
 Gunbird was first played in a raster graphic based display with a vertical screen of 224 x 320 pixels resolution and 4096 colours.
 
+** A bit of history** 
+Gunbird was a game developed and published by Psikyo for Japanese arcades in 1994. It was designed for upright cabinets (see technical details above). The main artist of the game was Hirofumi Nakamura and the whole team was pretty much the same that made Aero Fighters in 1992. This had a great impact on the game design; for instance, the decision of the levels being randomly selected is extracted form Aero Fighters.
+
