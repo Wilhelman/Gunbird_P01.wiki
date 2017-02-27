@@ -1,8 +1,11 @@
-**About the game**
+**Genre**
 
-Similar games: Sengoku Ace and Strikers 1945 (by Psikio). Parodius, Aero Fighters, Shikigami no Shiro.
+Gunbird is a shoot’em up game with the popular vertical scrolling at that time. It also belongs to the bullet hell category as there are a lot of enemies and projectiles in the screen to be dodged. 
 
-Genre: vertical shoot’em up. 
+**Similar games**
+
+This game is not considered a piece of innovation as it’s just another shoot’em up with nothing new to mention form others at that time. In fact, the game is almost a copy of the other Pskyo titles such as Striker 1945 (1995) and Samurai Aces (1993). Another similar game could be Shikigami no Shiro (Alfa System, 2001) or Aero Fighters (Video System, 1992). 
+
 
 **Technical specifications**
 
