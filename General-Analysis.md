@@ -22,4 +22,6 @@ Audio:
 
 Custom chips: PS2001B, PS3103, PS3204, PS3305
 
-Display: raster graphics, 224 x 320 pixels (vertical), 4096 colours. 
+
+Gunbird was first played in a raster graphic based display with a vertical screen of 224 x 320 pixels resolution and 4096 colours.
+
