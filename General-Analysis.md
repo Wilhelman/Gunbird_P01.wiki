@@ -49,6 +49,6 @@ The game has been rereleased several times since its first appearance in almost 
 * _Steam_; NA: July 17, 2015
 
 
-The versions of the game had little changes depending on the platform, for example 
+The versions of the game had some changes depending on the platform. For example, the PlayStation version, which was released under the name of Mobile Light Force in March 2003 was changed; the characters were renamed after XS employees, the plot was completly removed as the multiple endings among other things.
 
 
