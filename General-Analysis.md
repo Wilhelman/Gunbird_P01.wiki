@@ -5,6 +5,7 @@ Gunbird is a shoot’em up game with the popular vertical scrolling at that time
 Although this game did recieve positive critcs, it is not considered a piece of innovation as it’s just another shoot’em up with nothing new to mention form others at that time. The game takes a lot of things from the other Pskyo's titles such as Striker 1945 (1995) and Samurai Aces (1993). In fact, the power-up icons are the same that appear in Striker 1945. Another similar game could be Shikigami no Shiro (Alfa System, 2001) or Aero Fighters (Video System, 1992). 
 
 ![](https://upload.wikimedia.org/wikipedia/en/e/eb/Aero_Fighters_Poster.png)
+![](http://www.freeroms.com/roms_screenshot2/mame_samurai_aces_(world)_2.gif)
 
 
 
