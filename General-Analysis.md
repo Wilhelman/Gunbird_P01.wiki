@@ -1,4 +1,4 @@
-**About the game**
+## **About the game**
 
 Gunbird is a shoot’em up game with the popular vertical scrolling at that time. It also belongs to the bullet hell category as there are a lot of enemies and projectiles in the screen to be dodged. 
 
