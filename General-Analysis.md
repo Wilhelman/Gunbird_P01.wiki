@@ -6,7 +6,6 @@ Although this game did recieve positive critcs, it is not considered a piece of 
 
 ![](https://upload.wikimedia.org/wikipedia/en/e/eb/Aero_Fighters_Poster.png)
 
-_hello_
 
 
 **Technical specifications**
