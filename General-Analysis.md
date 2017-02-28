@@ -38,16 +38,12 @@ The game has been rereleased several times since its first appearance in almost 
 	
 Arcade
 
-JP: 1994
-
-Sega Saturn
-
+JP: 1994; Sega Saturn
 JP: December 15, 1995
 
 PlayStation
 
 JP: December 15, 1995
-
 EU: 2002
 
 NA: March 19, 2003
