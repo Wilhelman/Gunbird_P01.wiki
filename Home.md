@@ -8,7 +8,7 @@ Since its release the game has been published in different kind of platforms suc
 
 The game allows you to choose between five different characters, each one with its own skills and powers. The objective of the game is to obtain the four shards of a magic mirror in order to get a wish once they are all assembled. They will fight against The Trump (a group of three pirates) for the fragments of the mirror.
 
-There a total of seven levels. The four shards of the mirror are obtained in the first four levels and the wish is made once the player has completed three extra levels. In the end of each level you’ll have one boss to beat and a piece of the main plot is revealed.
+There a two loop with seven levels each. The four shards of the mirror are obtained in the first four levels (which are randomly selected) and the wish is made once the player has completed three extra levels. In the end of each level you’ll have one boss to beat and a piece of the main plot is revealed.but in the second loop the difficult is increased and stroy plot is removed.
 
 ![Gunbird_gameplay01](http://shmups.com/reviews/gunbird/gun30.png)    ![Gunbird_gameplay02](http://shmups.com/reviews/gunbird/gun14.png)    ![Gunbird_gameplay03](http://shmups.com/reviews/gunbird/gun03.png)
 
