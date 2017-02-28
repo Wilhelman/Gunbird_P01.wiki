@@ -6,6 +6,7 @@ Although this game did recieve positive critcs, it is not considered a piece of 
 
 ![](http://museodelvideojuego.com/wp-content/uploads/2008/11/aero-fighters-002.png)
 ![](http://www.vizzed.com/videogames/mame/screenshot/Samurai%20Aces%20(World)-3.png)
+![](https://2.bp.blogspot.com/-Jxsc-9nQ4Qg/UOcdd5CqAvI/AAAAAAAAFHE/3zmVLPhjF2k/s640/Strikers+1945+III+t.png)
 ***
 ## **Technical specifications**
 
