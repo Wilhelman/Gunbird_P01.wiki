@@ -56,4 +56,6 @@ The versions of the game had some changes depending on the platform. For example
 
 The game has a second part called Gunbird 2 lauched four years later (1998). The game was developed by Psikyo and published by Capcom. It followed the same two loop based dynamic but improving the gameplay of the original.
 
+Links to add to favourites: https://www.gamefaqs.com/arcade/567796-gunbird/reviews/160063
+
 
