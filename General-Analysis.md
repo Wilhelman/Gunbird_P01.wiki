@@ -6,8 +6,7 @@ Although this game did recieve positive critcs, it is not considered a piece of 
 
 ![](https://upload.wikimedia.org/wikipedia/en/e/eb/Aero_Fighters_Poster.png)
 
-**
-
+***
 **Technical specifications**
 
 Gunbird was released first for the Arcade System Psikyo 1st Generation (launched in 1993). This arcade system board was created by the same Psikyo developer to be placed at video arcades. The system was formed by the following electronic components:
