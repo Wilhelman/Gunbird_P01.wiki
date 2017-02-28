@@ -49,6 +49,8 @@ The game has been rereleased several times since its first appearance in almost 
 * _Steam_; NA: July 17, 2015
 
 
-The versions of the game had some changes depending on the platform. For example, the PlayStation version, which was released under the name of Mobile Light Force in March 2003 was changed; the characters were renamed after XS employees, the plot was completly removed as the multiple endings among other things.
+The versions of the game had some changes depending on the platform. For example, the PlayStation version, which was released under the name of Mobile Light Force in March 2003 was changed; the characters were renamed after XS employees, the plot was completly removed as the multiple endings among other things. 
+
+The game has a second part called Gunbird 2 lauched four years later (1998). The game was developed by Psikyo and published by Capcom. It followed the same two loop based dynamic but improving the gameplay of the original. In 2005 the Special gunbird Edition was released for PlayStation 2 including both games.
 
 
