@@ -36,19 +36,19 @@ Gunbird was a game developed and published by Psikyo for Japanese arcades in 199
 The game has been rereleased several times since its first appearance in almost every platform. The first version were launched in Japan first and then in another countries. But this changed when the platforms began to offer online tools to publish the game so it could be released globally at the same time. On the following list you can see all the versions in chronological order: 
 
 	
-* Arcade; JP: 1994; 
+* _Arcade_; JP: 1994; 
 
-* Sega Saturn; JP: December 15, 1995
+* _Sega Saturn_; JP: December 15, 1995
 
-* PlayStation; JP: December 15, 1995; EU: 2002; NA: March 19, 2003
+* _PlayStation_; JP: December 15, 1995; EU: 2002; NA: March 19, 2003
 
-* Yahoo Mobile, 2002
+* _Yahoo Mobile_, 2002
 
-* PlayStation Network; NA: June 25, 2009
+* _PlayStation Network_; NA: June 25, 2009
 
-* Steam; NA: July 17, 2015
+* _Steam_; NA: July 17, 2015
 
 
-The versions of the game had little changes depending on the platform, for example…
+The versions of the game had little changes depending on the platform, for example 
 
 
