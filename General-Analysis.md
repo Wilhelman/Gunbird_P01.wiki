@@ -24,7 +24,7 @@ Custom chips: PS2001B, PS3103, PS3204, PS3305
 Gunbird was first played in a raster graphic based display with a vertical screen of 224 x 320 pixels resolution and 4096 colours.
 
 
-![hello](http://www.system16.com/boards/s1945_pcb.jpg)
+![sdsa](https://i.ytimg.com/vi/An0No_Cze2s/maxresdefault.jpg)
 
 **A bit of history**
  
