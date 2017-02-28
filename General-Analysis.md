@@ -12,7 +12,7 @@ Although this game did recieve positive critcs, it is not considered a piece of 
 
 Gunbird was released first for the Arcade System Psikyo 1st Generation (launched in 1993). This arcade system board was created by the same Psikyo developer to be placed at video arcades. The system was formed by the following electronic components:
 
-- Processor: Motorolla 68EC020 + PIC16C57 (optional microcontroller). 
+Processor: Motorolla 68EC020 + PIC16C57 (optional microcontroller). 
 
 Audio: 
 
@@ -21,7 +21,7 @@ Audio:
 - Sound chip UPD7759C
 - Konami Chip 007232
 
-- Custom chips: PS2001B, PS3103, PS3204, PS3305
+Custom chips: PS2001B, PS3103, PS3204, PS3305
 
 
 Gunbird was first played in a raster graphic based display with a vertical screen of 224 x 320 pixels resolution and 4096 colours.
