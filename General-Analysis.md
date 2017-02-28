@@ -44,7 +44,7 @@ The game has been rereleased several times since its first appearance in almost 
 
 * _Yahoo Mobile_, 2002
 
-* _PlaySattion 2_; JP: 19 February 2004; EU: 18 March 2005; UK: 30 March 2005
+* _PlaySattion 2_; JP: 19 February 2004; EU: 18 March 2005; UK: 30 March 2005. This version was called Gunbird Special Edition and included both Gunbird and Gunbird 2.
 
 * _PlayStation Network_; NA: June 25, 2009
 
