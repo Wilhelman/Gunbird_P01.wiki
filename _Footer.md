@@ -1,0 +1,1 @@
+Arcade System Psikyo 1st Generation
