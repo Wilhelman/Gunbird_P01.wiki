@@ -22,7 +22,7 @@ it acquires some remote control star shaped shots which will suit us particularl
 ![Valnus_profile](http://oi64.tinypic.com/2repown.jpg)    ![valnus_gameplay](http://oi64.tinypic.com/2l8zuyv.jpg)
 
 
-* **Yuan Nang:** Her _basic attack_ is kind like marion or ash with the particularity that when you have a few _powerups_ swords will be fired parallel to the shots that improve the width of the attack. 
+* **Yuan Nang:** Her _basic attack_ is kind like marion or ash with the particularity that when you have a few _powerups_, swords will be fired parallel to the shots that improve the width of the attack. 
 She'll attack with his staff as a _special attack_ dealing a huge damage although it is not recommended to use since is the attack with smaller reach of all the characters. The _bomb_ creates clones of Yuan Nang which first move downwards and span the entire horizontal axis of the screen to, after some delay, they throw themselves upwards causing damage to all the enemies they cross.
 
 ![YuanNang_profile](http://oi63.tinypic.com/2hdwuvs.jpg)    ![yuanNang_gameplay](http://oi64.tinypic.com/16leihy.jpg)
