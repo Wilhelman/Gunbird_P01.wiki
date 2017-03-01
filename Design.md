@@ -1,6 +1,6 @@
 ## **Gameplay**
 
-Gunbird is a vertical scroll shooter aswell cataloged as bullet hell with simple mechanics in which good reflexes are highly rewarded. The main mechanics is to avoid the shots of the enemies, destroy the enemies and defeat the boss of each level to continue to the next one. In each level we can pick up powerups to upgrade our shooting power, store all the bombs we can to use them at the most opportune moment and collect all the coins to achieve the highest possible score.
+_Gunbird_ is a vertical scroll shooter aswell cataloged as bullet hell with simple mechanics in which good reflexes are highly rewarded. The main mechanics is to avoid the shots of the enemies, destroy the enemies and defeat the boss of each level to continue to the next one. In each level we can pick up powerups to upgrade our shooting power, store all the bombs we can to use them at the most opportune moment and collect all the coins to achieve the highest possible score.
 
 Every coin that you introduce to the game will give you three lives and one bullet of any enemy will less you one, so you have to play very carefully! If you get hitted by an aerial enemy, you will lose one powerup upgrade and you will also get stunned so be aware of the enemies approaching you. Something to have in mind is that all the normal enemies can be obviated but the boss have to be defeated to continue through the game.
 
@@ -13,8 +13,8 @@ A great distinctive of this game is the variety of the characters that bring us 
 ![Ash_profile](http://vignette2.wikia.nocookie.net/psikyo/images/b/b1/Ash.png/revision/latest/scale-to-width-down/280?cb=20160528015045)
 
 
-* Marion:
- El disparo principal sin aplicar ningún modificador es débil comparado al resto de los personajes pero una vez recogemos algun powerup adquiere unos disparos teledirigidos en forma de estrella que nos ira especialmente bien para enemigos con alta movilidad. El disparo especial es un único disparo que se desplaza verticalmente en la pantalla y que causa una explosion de gran daño en una zona de tamaño mediano. Finalmente la bomba abarca gran parte de la pantalla lanzando dieciseis boomerangs en ocho direcciones eliminando casi cualquier tipo de enemigo secundario.
+* **Marion:** His _basic shot_ does low damage compared to the rest of the characters but once we got some powerups 
+it acquires some remote control star shaped shots which will suit us particularly well against enemies with high movility. The _special shot_ is a unique shot that moves vertically on the screen and causes a big explosion of huge damage. The _bomb_ covers much of the screen by throwing sixteen boomerangs in eight directions knocking out almost any type of enemy.
 
 ![Marion_profile](http://vignette1.wikia.nocookie.net/psikyo/images/5/56/Marion.png/revision/latest/scale-to-width-down/280?cb=20160528154758)
 
