@@ -17,17 +17,18 @@ it acquires some remote control star shaped shots which will suit us particularl
 ![Marion_profile](http://oi65.tinypic.com/2dc6bva.jpg)    ![marion_gameplay](http://oi64.tinypic.com/scfh9j.jpg)
 
 
-* Valnus: The _basic shot_ of Valnus is one of the best of the game dealing pretty amount of damage and, when we store some _powerups_ it will shoot more parallel lasers that will expand the area of the shot. The _special shot_ deals a huge damage throwing his own firsts, it works especially well against tough enemies. When valnus active the _bomb_ he will shoot lasers in vertical and horizontal direction dealing a lot of damage in a huge area. The only bad is that, when he is activating his bomb, the movility will be significantly reduced.
+* **Valnus:** The _basic shot_ of Valnus is one of the best of the game dealing pretty amount of damage and, when we store some _powerups_ it will shoot more parallel lasers that will expand the area of the shot. The _special shot_ deals a huge damage throwing his own firsts, it works especially well against tough enemies. When valnus active the _bomb_ he will shoot lasers in vertical and horizontal direction dealing a lot of damage in a huge area. The only bad is that, when he is activating his bomb, the movility will be significantly reduced.
 
 ![Valnus_profile](http://oi64.tinypic.com/2repown.jpg)    ![valnus_gameplay](http://oi64.tinypic.com/2l8zuyv.jpg)
 
 
-* Yuan Nang: Su disparo principal es muy parecido al de Marion, son rafagas de rayos que hacen un daño base a los enemigos. Al mejorarlo con powerups, se dispararan más rayos y espadas paralelas a los disparos que mejoran el ancho del ataque. Su ataque especial ataca con su bara realizando un gran daño aunque es poco recomendable su uso dado que es el ataque con menor alcance de todos los personajes. La bomba crea clones de Yuan Nang que se desplazan primero hacia abajo y que abarcan todo el eje horizontal de la pantalla para, despues de un delay, se lanzan hacia arriba causando daño a todos los enemigos con los que se crucen.
+* **Yuan Nang:** Her _basic attack_ is kind like marion or ash with the particularity that when you have a few _powerups_ swords will be fired parallel to the shots that improve the width of the attack. 
+She'll attack with his staff as a _special attack_ dealing a huge damage although it is not recommended to use since is the attack with smaller reach of all the characters. The _bomb_ creates clones of Yuan Nang which first move downwards and span the entire horizontal axis of the screen to, after some delay, they throw themselves upwards causing damage to all the enemies they cross.
 
 ![YuanNang_profile](http://oi63.tinypic.com/2hdwuvs.jpg)    ![yuanNang_gameplay](http://oi64.tinypic.com/16leihy.jpg)
 
 
-* Tetsu: His _basic shots_ are blue concentred laser burst of medium damage. As we pick up _powerups_ we'll enlarge the shots and add some rockets that will deal more damage to the enemies. The _special shot_ are a blast of rockets that will cover much of the screen if we move horizontally. The _bomb_ throw four incendiary bombs that will explode forming vertical fire columns.
+* **Tetsu:** His _basic shots_ are blue concentred laser burst of medium damage. As we pick up _powerups_ we'll enlarge the shots and add some rockets that will deal more damage to the enemies. The _special shot_ are a blast of rockets that will cover much of the screen if we move horizontally. The _bomb_ throw four incendiary bombs that will explode forming vertical fire columns.
 
 ![Tetsu_profile](http://oi67.tinypic.com/2cifbdx.jpg)    ![tetsu_gameplay](http://oi67.tinypic.com/1zv8u21.jpg)
 
