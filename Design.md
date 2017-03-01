@@ -10,8 +10,9 @@ Un gran distintivo de este juego es la variedad de personajes que nos proporcion
 
 ![Ash_profile](http://vignette2.wikia.nocookie.net/psikyo/images/b/b1/Ash.png/revision/latest/scale-to-width-down/280?cb=20160528015045)
 
-* Marion: El disparo principal sin aplicar ningún modificador es débil comparado al resto de los personajes pero una vez recogemos algun powerup adquiere unos disparos teledirigidos en forma de estrella que nos ira especialmente bien para enemigos con alta movilidad. El disparo especial es un único disparo que se desplaza verticalmente en la pantalla y que causa una explosion de gran daño en una zona de tamaño mediano. Finalmente la bomba abarca gran parte de la pantalla lanzando dieciseis boomerangs en ocho direcciones eliminando casi cualquier tipo de enemigo secundario.
 ![Marion_profile](http://vignette1.wikia.nocookie.net/psikyo/images/5/56/Marion.png/revision/latest/scale-to-width-down/280?cb=20160528154758)
+* Marion: El disparo principal sin aplicar ningún modificador es débil comparado al resto de los personajes pero una vez recogemos algun powerup adquiere unos disparos teledirigidos en forma de estrella que nos ira especialmente bien para enemigos con alta movilidad. El disparo especial es un único disparo que se desplaza verticalmente en la pantalla y que causa una explosion de gran daño en una zona de tamaño mediano. Finalmente la bomba abarca gran parte de la pantalla lanzando dieciseis boomerangs en ocho direcciones eliminando casi cualquier tipo de enemigo secundario.
+
 
 * Valnus: Sus disparos base son bastante potentes que potencia lanzando rayos paralelos que amplian su zona de tiro. Como disparo especial, valnus carga y dispara sus propios puños causando un grandisimo daño a los enemigos, funciona especialmente bien contra enemigos duros. Al activar su bomba, dispara lasers en direccion vertical y horizontal casusando mucho daño en area pero con la desventaja de moverse lentamente en su ejecucion.
 ![Valnus_profile](http://vignette2.wikia.nocookie.net/psikyo/images/9/91/Valnus.png/revision/latest/scale-to-width-down/280?cb=20160528154759)
