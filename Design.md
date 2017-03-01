@@ -8,7 +8,7 @@ A great distinctive of this game is the variety of the characters that bring us 
 
 * **Ash:** Ash's _basic shot_ is a laser burst that deals medium damage witch we can upgrade picking up _powerups_ to increase the number of lasers, the total size of the burst and an aditional proyectile that looks like an energy pulse. His _special attack_ will shoot one big ball of energy that will explode and spread in little bullets that will hurt the first enemy impacted and all the enemies behind the first one. The _bomb_ is a huge explosion that will not only hurt almost every enemy but will protect us from all the shots in the blast radius.
 
-![Ash_profile](http://oi67.tinypic.com/54dlxd.jpg)![Ash_gameplay](http://oi64.tinypic.com/miju3p.jpg)![ash_gameplay2](http://oi63.tinypic.com/aol79c.jpg)
+![Ash_profile](http://oi67.tinypic.com/54dlxd.jpg)    ![Ash_gameplay](http://oi64.tinypic.com/miju3p.jpg)
 
 
 * **Marion:** His _basic shot_ does low damage compared to the rest of the characters but once we got some _powerups_ 
