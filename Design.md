@@ -1,6 +1,6 @@
 ## **Gameplay**
 
-Gunbird is a vertical scroll shooter aswell cataloged as bullet hell with simple mechanics in which good reflexes are highly rewarded. The main mechanic is to avoid the shots of the enemies, destroy the enemies and defeat the boss of each level to continue to the next one. In each level we can pick up powerups to upgrade our shooting power, store all the bombs we can to use them at the most opportune moment and collect all the coins to achieve the highest possible score.
+Gunbird is a vertical scroll shooter aswell cataloged as bullet hell with simple mechanics in which good reflexes are highly rewarded. The main mechanics is to avoid the shots of the enemies, destroy the enemies and defeat the boss of each level to continue to the next one. In each level we can pick up powerups to upgrade our shooting power, store all the bombs we can to use them at the most opportune moment and collect all the coins to achieve the highest possible score.
 
 Every coin that you introduce to the game will give you three lives and one bullet of any enemy will less you one, so you have to play very carefully! If you get hitted by an aerial enemy, you will lose one powerup upgrade and you will also get stunned so be aware of the enemies approaching you. Something to have in mind is that all the normal enemies can be obviated but the boss have to be defeated to continue through the game.
 
@@ -8,7 +8,7 @@ It is a dificult game which the difficulty curve is quite marked because, while 
 
 A great distinctive of this game is the variety of the characters that bring us new types of shots and specials attacks that we recap below:
 
-* Ash: mimimi
+* Ash: Ash's basic shot is a laser burst that deals medium damage witch we can upgrade picking up powerups to increase the number of lasers, the total size of the burst and an aditional proyectile that looks like an energy pulse. His special attack will shot one big ball of energy that will explode and spread in little bullets that will hurt the first enemy impacted and all the enemies behind the first one. The bomb is a huge explosion that will not only hurt almost every enemy but protect us from all the shots in the blast radius.
 
 ![Ash_profile](http://vignette2.wikia.nocookie.net/psikyo/images/b/b1/Ash.png/revision/latest/scale-to-width-down/280?cb=20160528015045)
 
