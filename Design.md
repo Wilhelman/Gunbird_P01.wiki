@@ -13,13 +13,15 @@ A great distinctive of this game is the variety of the characters that bring us 
 ![Ash_profile](http://vignette2.wikia.nocookie.net/psikyo/images/b/b1/Ash.png/revision/latest/scale-to-width-down/280?cb=20160528015045)
 
 
-* **Marion:** His _basic shot_ does low damage compared to the rest of the characters but once we got some powerups 
+* **Marion:** His _basic shot_ does low damage compared to the rest of the characters but once we got some _powerups_ 
 it acquires some remote control star shaped shots which will suit us particularly well against enemies with high movility. The _special shot_ is a unique shot that moves vertically on the screen and causes a big explosion of huge damage. The _bomb_ covers much of the screen by throwing sixteen boomerangs in eight directions knocking out almost any type of enemy.
 
 ![Marion_profile](http://vignette1.wikia.nocookie.net/psikyo/images/5/56/Marion.png/revision/latest/scale-to-width-down/280?cb=20160528154758)
 
 
-* Valnus: Sus disparos base son bastante potentes que potencia lanzando rayos paralelos que amplian su zona de tiro. Como disparo especial, valnus carga y dispara sus propios puños causando un grandisimo daño a los enemigos, funciona especialmente bien contra enemigos duros. Al activar su bomba, dispara lasers en direccion vertical y horizontal casusando mucho daño en area pero con la desventaja de moverse lentamente en su ejecucion.
+* Valnus: The _basic shot_ of Valnus is one of the best of the game dealing pretty amount of damage and, when we store some _powerups_ it will shot more parallel lasers that will expand the area of shot. The _special shot_ deals a huge damage throwing his own firsts, it works especially well against tough enemies. When valnus active the _bomb_ he will shot lasers in vertical and horizontal direction dealing a lot of damage in a huge area, the only bad is that when he is shooting his bomb, the movility will be reduced significantly.
+
+Sus disparos base son bastante potentes que potencia lanzando rayos paralelos que amplian su zona de tiro. Como disparo especial, valnus carga y dispara sus propios puños causando un grandisimo daño a los enemigos, funciona especialmente bien contra enemigos duros. Al activar su bomba, dispara lasers en direccion vertical y horizontal casusando mucho daño en area pero con la desventaja de moverse lentamente en su ejecucion.
 
 ![Valnus_profile](http://vignette2.wikia.nocookie.net/psikyo/images/9/91/Valnus.png/revision/latest/scale-to-width-down/280?cb=20160528154759)
 
