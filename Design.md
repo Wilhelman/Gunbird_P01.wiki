@@ -19,7 +19,7 @@ it acquires some remote control star shaped shots which will suit us particularl
 
 * Valnus: The _basic shot_ of Valnus is one of the best of the game dealing pretty amount of damage and, when we store some _powerups_ it will shoot more parallel lasers that will expand the area of the shot. The _special shot_ deals a huge damage throwing his own firsts, it works especially well against tough enemies. When valnus active the _bomb_ he will shoot lasers in vertical and horizontal direction dealing a lot of damage in a huge area. The only bad is that, when he is activating his bomb, the movility will be significantly reduced.
 
-![Valnus_profile](http://vignette2.wikia.nocookie.net/psikyo/images/9/91/Valnus.png/revision/latest/scale-to-width-down/280?cb=20160528154759)
+![Valnus_profile](http://vignette2.wikia.nocookie.net/psikyo/images/9/91/Valnus.png/revision/latest/scale-to-width-down/280?cb=20160528154759)    ![valnus_gameplay](http://oi64.tinypic.com/2l8zuyv.jpg)
 
 
 * Tetsu: His _basic shots_ are blue concentred laser burst of medium damage. As we pick up _powerups_ we'll enlarge the shots and add some rockets that will deal more damage to the enemies. The _special shot_ are a blast of rockets that will cover much of the screen if we move horizontally. The _bomb_ throw four incendiary bombs that will explode forming vertical fire columns.
