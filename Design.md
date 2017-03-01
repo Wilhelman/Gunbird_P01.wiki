@@ -8,7 +8,7 @@ It is a dificult game which the difficulty curve is quite marked because, while 
 
 A great distinctive of this game is the variety of the characters that bring us new types of shots and specials attacks that we recap below:
 
-* **Ash:** Ash's _basic shot_ is a laser burst that deals medium damage witch we can upgrade picking up _powerups_ to increase the number of lasers, the total size of the burst and an aditional proyectile that looks like an energy pulse. His _special attack_ will shot one big ball of energy that will explode and spread in little bullets that will hurt the first enemy impacted and all the enemies behind the first one. The _bomb_ is a huge explosion that will not only hurt almost every enemy but will protect us from all the shots in the blast radius.
+* **Ash:** Ash's _basic shot_ is a laser burst that deals medium damage witch we can upgrade picking up _powerups_ to increase the number of lasers, the total size of the burst and an aditional proyectile that looks like an energy pulse. His _special attack_ will shoot one big ball of energy that will explode and spread in little bullets that will hurt the first enemy impacted and all the enemies behind the first one. The _bomb_ is a huge explosion that will not only hurt almost every enemy but will protect us from all the shots in the blast radius.
 
 ![Ash_profile](http://vignette2.wikia.nocookie.net/psikyo/images/b/b1/Ash.png/revision/latest/scale-to-width-down/280?cb=20160528015045)
 
@@ -19,9 +19,7 @@ it acquires some remote control star shaped shots which will suit us particularl
 ![Marion_profile](http://vignette1.wikia.nocookie.net/psikyo/images/5/56/Marion.png/revision/latest/scale-to-width-down/280?cb=20160528154758)
 
 
-* Valnus: The _basic shot_ of Valnus is one of the best of the game dealing pretty amount of damage and, when we store some _powerups_ it will shot more parallel lasers that will expand the area of shot. The _special shot_ deals a huge damage throwing his own firsts, it works especially well against tough enemies. When valnus active the _bomb_ he will shot lasers in vertical and horizontal direction dealing a lot of damage in a huge area, the only bad is that when he is shooting his bomb, the movility will be reduced significantly.
-
-Sus disparos base son bastante potentes que potencia lanzando rayos paralelos que amplian su zona de tiro. Como disparo especial, valnus carga y dispara sus propios puños causando un grandisimo daño a los enemigos, funciona especialmente bien contra enemigos duros. Al activar su bomba, dispara lasers en direccion vertical y horizontal casusando mucho daño en area pero con la desventaja de moverse lentamente en su ejecucion.
+* Valnus: The _basic shot_ of Valnus is one of the best of the game dealing pretty amount of damage and, when we store some _powerups_ it will shoot more parallel lasers that will expand the area of the shot. The _special shot_ deals a huge damage throwing his own firsts, it works especially well against tough enemies. When valnus active the _bomb_ he will shoot lasers in vertical and horizontal direction dealing a lot of damage in a huge area. The only bad is that, when he is activating his bomb, the movility will be significantly reduced.
 
 ![Valnus_profile](http://vignette2.wikia.nocookie.net/psikyo/images/9/91/Valnus.png/revision/latest/scale-to-width-down/280?cb=20160528154759)
 
