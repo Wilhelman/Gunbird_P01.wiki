@@ -8,12 +8,13 @@ It is a dificult game which the difficulty curve is quite marked because, while 
 
 A great distinctive of this game is the variety of the characters that bring us new types of shots and specials attacks that we recap below:
 
-* Ash: Ash's basic shot is a laser burst that deals medium damage witch we can upgrade picking up powerups to increase the number of lasers, the total size of the burst and an aditional proyectile that looks like an energy pulse. His special attack will shot one big ball of energy that will explode and spread in little bullets that will hurt the first enemy impacted and all the enemies behind the first one. The bomb is a huge explosion that will not only hurt almost every enemy but protect us from all the shots in the blast radius.
+* **Ash:** Ash's _basic shot_ is a laser burst that deals medium damage witch we can upgrade picking up _powerups_ to increase the number of lasers, the total size of the burst and an aditional proyectile that looks like an energy pulse. His _special attack_ will shot one big ball of energy that will explode and spread in little bullets that will hurt the first enemy impacted and all the enemies behind the first one. The _bomb_ is a huge explosion that will not only hurt almost every enemy but will protect us from all the shots in the blast radius.
 
 ![Ash_profile](http://vignette2.wikia.nocookie.net/psikyo/images/b/b1/Ash.png/revision/latest/scale-to-width-down/280?cb=20160528015045)
 
 
-* Marion: El disparo principal sin aplicar ningún modificador es débil comparado al resto de los personajes pero una vez recogemos algun powerup adquiere unos disparos teledirigidos en forma de estrella que nos ira especialmente bien para enemigos con alta movilidad. El disparo especial es un único disparo que se desplaza verticalmente en la pantalla y que causa una explosion de gran daño en una zona de tamaño mediano. Finalmente la bomba abarca gran parte de la pantalla lanzando dieciseis boomerangs en ocho direcciones eliminando casi cualquier tipo de enemigo secundario.
+* Marion:
+ El disparo principal sin aplicar ningún modificador es débil comparado al resto de los personajes pero una vez recogemos algun powerup adquiere unos disparos teledirigidos en forma de estrella que nos ira especialmente bien para enemigos con alta movilidad. El disparo especial es un único disparo que se desplaza verticalmente en la pantalla y que causa una explosion de gran daño en una zona de tamaño mediano. Finalmente la bomba abarca gran parte de la pantalla lanzando dieciseis boomerangs en ocho direcciones eliminando casi cualquier tipo de enemigo secundario.
 
 ![Marion_profile](http://vignette1.wikia.nocookie.net/psikyo/images/5/56/Marion.png/revision/latest/scale-to-width-down/280?cb=20160528154758)
 
