@@ -11,7 +11,7 @@ A great distinctive of this game is the variety of the characters that bring us 
 ![Ash_profile](http://vignette2.wikia.nocookie.net/psikyo/images/b/b1/Ash.png/revision/latest/scale-to-width-down/280?cb=20160528015045)
 
 
-* **Marion:** His _basic shot_ does low damage compared to the rest of the characters but once we got some _powerups_ 
+* **Marion:** Her _basic shot_ does low damage compared to the rest of the characters but once we got some _powerups_ 
 it acquires some remote control star shaped shots which will suit us particularly well against enemies with high movility. The _special shot_ is a unique shot that moves vertically on the screen and causes a big explosion of huge damage. The _bomb_ covers much of the screen by throwing sixteen boomerangs in eight directions knocking out almost any type of enemy.
 
 ![Marion_profile](http://vignette1.wikia.nocookie.net/psikyo/images/5/56/Marion.png/revision/latest/scale-to-width-down/280?cb=20160528154758)
