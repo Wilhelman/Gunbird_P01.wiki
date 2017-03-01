@@ -1,5 +1,5 @@
 ## **Gameplay**
-Gunbird es un shooter de scroll vertical catalogado tambien como bullethell de mecanicas sencillas en el que se premian los buenos reflejos. La mecanica esencial es esquivar los disparos de los enemigos, eliminar los enemigos y acabar con el jefe de cada nivel para seguir avanzando. En cada nivel podemos recoger powerups para mejorar nuestra potencia de ataque, almacenar todas las bombas que podamos para poder usarlas en el momento más oportuno y recoger todas las monedas que podamos para obtener la mayor puntuación posible.
+Gunbird is a vertical scroll shooter aswell cataloged as bullethell with simple mechanics in which good reflexes are highly rewarded. The main mechanic is to avoid the shots of the enemies, destroy the enemies and defeat the boss of each level to continue to the next one. In each level we can pick up powerups to upgrade our shooting power, store all the bombs we can to use them at the most opportune moment and collect all the coins to achieve the highest possible score.
 
 Cada moneda te proporciona 3 vidas y un disparo de cualquier enemigo te resta una vida, por lo que hay que jugar con mucho cuidado!
 Algo a tener en cuenta es que todos los enemigos secundarios se pueden obviar ignorandolos mientras que el jefe final debe ser derrotado para continuar. 
