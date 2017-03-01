@@ -22,7 +22,7 @@ it acquires some remote control star shaped shots which will suit us particularl
 ![Valnus_profile](http://vignette2.wikia.nocookie.net/psikyo/images/9/91/Valnus.png/revision/latest/scale-to-width-down/280?cb=20160528154759)
 
 
-* Tetsu: Sus disparos principales son rafagas rapidas y concentradas de daño medio. Al recoger powerups, ampliaremos los disparos y además dispararemos cohetes que inflingen aun más daño a los enemigos. El disparo especial dispara una rafaga de cochetes que si movemos correctamente a tetsu, pueden abarcar gran parte de la pantalla. Como bomba, tetsu lanza 4 bombas incendiarias que explotan creando columnas de fuego verticales.
+* Tetsu: His _basic shots_ are blue concentred laser burst of medium damage. As we pick up _powerups_ we'll enlarge the shots and add some rockets that will deal more damage to the enemies. The _special shot_ are a blast of rockets that will cover much of the screen if we move horizontally. The _bomb_ throw four incendiary bombs that will explode forming vertical fire columns.
 
 ![Tetsu_profile](http://vignette2.wikia.nocookie.net/psikyo/images/c/c8/Tetsu.png/revision/latest/scale-to-width-down/280?cb=20160528015046)
 
@@ -32,7 +32,7 @@ it acquires some remote control star shaped shots which will suit us particularl
 ![YuanNang_profile](http://vignette3.wikia.nocookie.net/psikyo/images/5/5c/Yuan-Nang.png/revision/latest/scale-to-width-down/280?cb=20160528015046)
 
 
-Pro tips and useful mechanical knowledge:
+Tips and useful mechanical knowledge:
 
 1. Every coin that you introduce to the game will give you three lives and one bullet of any enemy will less you one, so you have to play very carefully!
 
