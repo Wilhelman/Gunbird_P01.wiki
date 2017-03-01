@@ -1,1 +1,28 @@
+## **Gameplay**
+Gunbird es un videojuego de mecanicas sencillas en el que se premian los buenos reflejos. La mecanica esencial es esquivar los disparos de los enemigos, eliminar los enemigos y acabar con el jefe de cada nivel para seguir avanzando. Algo a tener en cuenta es que todos los enemigos secundarios se pueden obviar ignorandolos mientras que el jefe final debe ser derrotado para continuar.
 
+Cada moneda ( coin ) te proporciona 3 vidas y un disparo de cualquier enemigo te resta una vida, por lo que hay que jugar con mucho cuidado! Se trata de un videojuego bastante dificil en el que la curva de dificultad esta bastante marcada ya que, mientras que en los primeros niveles los enemigos y jefes nos dan algo de espacio para respirar, una vez se completa el espejo el juego se convierte en un autentico infierno. Es por eso que gunbird asusta a la mayoria de jugadores una vez pasado ese punto, pero si tu eres un jugador al cual 
+Un gran distintivo de este juego es la variedad de personajes que nos proporcionan nuevos tipos de disparo y de ataques especiales que describimos a continuación:
+
+* Marion: El disparo principal sin aplicar ningún modificador es débil comparado al resto de los personajes pero una vez recogemos algun powerup adquiere unos disparos teledirigidos en forma de estrella que nos ira especialmente bien para enemigos con alta movilidad. El disparo especial es un único disparo que se desplaza verticalmente en la pantalla y que causa una explosion de gran daño en una zona de tamaño mediano. Finalmente la bomba abarca gran parte de la pantalla lanzando dieciseis boomerangs en ocho direcciones eliminando casi cualquier tipo de enemigo secundario.
+
+* Valnus: Sus disparos base son bastante potentes que potencia lanzando rayos paralelos que amplian su zona de tiro. Como disparo especial, valnus carga y dispara sus propios puños causando un grandisimo daño a los enemigos, funciona especialmente bien contra enemigos duros. Al activar su bomba, dispara lasers en direccion vertical y horizontal casusando mucho daño en area pero con la desventaja de moverse lentamente en su ejecucion.
+
+* 
+
+
+There's also the traditional Psikyo difficulty curve. The first few levels and bosses aren't too bad, but once you have all the pieces of that magic mirrior, the game stops pulling its punches and will go all out. The spike in difficulty might scare off some people, but if you're willing for a challenge, then by all means, keep going! Gunbird is a solid game and while it's not Psikyo's best work, it's good enough to be worth a play or two.
+
+There is a great deal of variety (tradeoffs) between characters. Marion (the young witch) has normal, but weak, forward shots, with homing stars, with a medium spread. Her bomb looks similar to sixteen boomeranges which move out at eight directions (45 degree angles). Her special attack is a concentrated magic blast that moves forward and causes damage until it runs out of energy or leaves the screen. (It is similar to Ash's special attack, except his will fragment upon hitting the first object.) A great 'defensive' player that you can let sit at the bottom of the screen, fire away, and dodge bullets. But she's not all that good against bosses. Valnus (the Russian robot) has powerful forward shots, and a laser that arcs to the sides of the shots. His bomb is lasers going out all four directions, or 90 degress, but has very poor maneuverability while using it. His special attack is a powerful extension of his hands, able to destroy minor bosses. Tetsu has a very concentrated (low spread) firepower which is excellent against bosses. His special attack is a wimpy missile barage. His bomb is a fire attack which does widespread damage. Finally, Yuan Nang (the Elf) seems to has a balance of concentrated shots, with two outside shots going forward. Her bomb is as good as the fire attack of Tetsu. But his special ability is also pretty weak -- a forward polearm that is nowhere near as powerful as Valnus' hands. Tetsu and Marion make a great two-player combination for their ability to deal with both a single large boss, and a large number of smaller enemies.
+
+
+
+Go from area to area, destroying minor enemies, minor bosses, and finally, some interesting major bosses. Each character has a different attack and bombing style of their own. Power-ups happen very quickly. Enemy shots are plentiful, and the environment is target-rich.
+This game offers a nice selection of characters to choose from. You may play as a 13 year-old witch (with a rabbit sidekick) riding a broom stick, a man with a jetpack, a Russian robot, an elf like female, or an old man riding a pedal helicopter. You may hold down the fire button for a few seconds, after which, a low grade special attack will be released upon etting off of the button. Very nice anime-style artwork -- visually appealing. Nice attract mode!
+
+
+
+## Controls
+
+
+Describe the mechanics of how the player actually plays the game. What rules does the game implement? What objects need to be defined, what events need to be raised, and what actions are fired for each event? It may be useful to break the objects down into subcategories - player character, 'non-player characters' (e.g. 'monsters'), room objects (walls, doors), scoring/health objects (treasure, fuel pellets, first aid kits etc.), controller objects etc.      Controls: Describe the user controls and how these relate to user actions (keyboard/mouse/gamepad)
