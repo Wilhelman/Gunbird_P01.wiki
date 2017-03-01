@@ -2,7 +2,7 @@
 
 Gunbird is a vertical scroll shooter aswell cataloged as bullet hell with simple mechanics in which good reflexes are highly rewarded. The main mechanic is to avoid the shots of the enemies, destroy the enemies and defeat the boss of each level to continue to the next one. In each level we can pick up powerups to upgrade our shooting power, store all the bombs we can to use them at the most opportune moment and collect all the coins to achieve the highest possible score.
 
-Every coin that you introduce to the game will give you three lives and one bullet of any enemy will less you one, so you have to play very carefully! If you hit Something to have in mind is that all the normal enemys can be obviated but the boss have to be defeated to continue through the game.
+Every coin that you introduce to the game will give you three lives and one bullet of any enemy will less you one, so you have to play very carefully! If you get hitted by an aerial enemy, you will lose one powerup upgrade and you will also get stunned so be aware of the enemies approaching you. Something to have in mind is that all the normal enemies can be obviated but the boss have to be defeated to continue through the game.
 
 Se trata de un videojuego bastante dificil en el que la curva de dificultad esta bastante marcada ya que, mientras que en los primeros niveles los enemigos y jefes nos dan algo de espacio para respirar, una vez se completa el espejo el juego se convierte en un autentico infierno. Es por eso que gunbird asusta a la mayoria de jugadores una vez pasado ese punto, pero si eres un jugador que le gustan los retos y que no te pongan el camino facil, disfrutaras cada nivel de este juego.
 
