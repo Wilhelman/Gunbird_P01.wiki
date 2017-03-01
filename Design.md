@@ -4,11 +4,14 @@ Gunbird is a vertical scroll shooter aswell cataloged as bullet hell with simple
 
 Every coin that you introduce to the game will give you three lives and one bullet of any enemy will less you one, so you have to play very carefully! If you get hitted by an aerial enemy, you will lose one powerup upgrade and you will also get stunned so be aware of the enemies approaching you. Something to have in mind is that all the normal enemies can be obviated but the boss have to be defeated to continue through the game.
 
-It is a dificult game in which the difficulty curve is quite marked because, while in the first levels the enemies and bosses will let you some space to have a breath, when the mirror is completed with all the fragments the game becomes a really hell. That's why gunbird scares most of the players past that point, but if you are a player that likes the challenges and do not get the easy way, you will enjoy each level of this game.
+It is a dificult game which the difficulty curve is quite marked because, while in the first levels the enemies and bosses will let you some space to have a breath, when the mirror is completed with all the fragments the game becomes a really hell. That's why gunbird scares most of the players past that point, but if you are a player that likes the challenges and do not get the easy way, you will enjoy each level of this game.
 
-Un gran distintivo de este juego es la variedad de personajes que nos proporcionan nuevos tipos de disparo y de ataques especiales que se describen a continuación:
+A great distinctive of this game is the variety of the characters that bring us new types of shots and specials attacks that we recap below:
+
+* Ash: mimimi
 
 ![Ash_profile](http://vignette2.wikia.nocookie.net/psikyo/images/b/b1/Ash.png/revision/latest/scale-to-width-down/280?cb=20160528015045)
+
 
 * Marion: El disparo principal sin aplicar ningún modificador es débil comparado al resto de los personajes pero una vez recogemos algun powerup adquiere unos disparos teledirigidos en forma de estrella que nos ira especialmente bien para enemigos con alta movilidad. El disparo especial es un único disparo que se desplaza verticalmente en la pantalla y que causa una explosion de gran daño en una zona de tamaño mediano. Finalmente la bomba abarca gran parte de la pantalla lanzando dieciseis boomerangs en ocho direcciones eliminando casi cualquier tipo de enemigo secundario.
 
