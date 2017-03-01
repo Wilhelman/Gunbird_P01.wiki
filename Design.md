@@ -14,7 +14,7 @@ A great distinctive of this game is the variety of the characters that bring us 
 * **Marion:** His _basic shot_ does low damage compared to the rest of the characters but once we got some _powerups_ 
 it acquires some remote control star shaped shots which will suit us particularly well against enemies with high movility. The _special shot_ is a unique shot that moves vertically on the screen and causes a big explosion of huge damage. The _bomb_ covers much of the screen by throwing sixteen boomerangs in eight directions knocking out almost any type of enemy.
 
-![Marion_profile](http://vignette1.wikia.nocookie.net/psikyo/images/5/56/Marion.png/revision/latest/scale-to-width-down/280?cb=20160528154758)    ![marion_gameplay](http://oi64.tinypic.com/scfh9j.jpg)
+![Marion_profile](http://oi65.tinypic.com/2dc6bva.jpg)    ![marion_gameplay](http://oi64.tinypic.com/scfh9j.jpg)
 
 
 * Valnus: The _basic shot_ of Valnus is one of the best of the game dealing pretty amount of damage and, when we store some _powerups_ it will shoot more parallel lasers that will expand the area of the shot. The _special shot_ deals a huge damage throwing his own firsts, it works especially well against tough enemies. When valnus active the _bomb_ he will shoot lasers in vertical and horizontal direction dealing a lot of damage in a huge area. The only bad is that, when he is activating his bomb, the movility will be significantly reduced.
