@@ -2,7 +2,7 @@
 
 _Gunbird_ is a vertical scroll shooter aswell cataloged as bullet hell with simple mechanics in which good reflexes are highly rewarded. The main mechanics is to avoid the shots of the enemies, destroy the enemies and defeat the boss of each level to continue to the next one. In each level we can pick up powerups to upgrade our shooting power, store all the bombs we can to use them at the most opportune moment and collect all the coins to achieve the highest possible score.
 
-It is a dificult game which the difficulty curve is quite marked because, while in the first levels the enemies and bosses will let you some space to have a breath, when the mirror is completed with all the fragments the game becomes a really hell. That's why gunbird scares most of the players past that point, but if you are a player that likes the challenges and do not get the easy way, you will enjoy each level of this game.
+It is a dificult game but, if we take look to the difficulty curve, we realize that is quite marked. That's because, while in the first levels the enemies and bosses will let you some space to have a breath, when the mirror is completed with all the fragments the game becomes a really hell. That's why gunbird scares most of the players past that point, but if you are a player that likes the challenges and do not get the easy way, you will enjoy each level of this game.
 
 A great distinctive of this game is the variety of the characters that bring us new types of shots and specials attacks that we recap below:
 
