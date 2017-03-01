@@ -24,7 +24,7 @@ Audio:
 Custom chips: PS2001B, PS3103, PS3204, PS3305
 
 
-The cabinet was equipped with a raster graphic based vertical display of 224 x 320 pixels resolution and 4096 colours.
+The cabinet was equipped with a raster graphic based vertical display of 224 x 320 pixels resolution and 4096 colours. The game also nedded a power supply of Direct Current with 5V/12V.
 
 
 ![sdsa](https://i.ytimg.com/vi/An0No_Cze2s/maxresdefault.jpg)
