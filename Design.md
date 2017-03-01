@@ -2,8 +2,6 @@
 
 _Gunbird_ is a vertical scroll shooter aswell cataloged as bullet hell with simple mechanics in which good reflexes are highly rewarded. The main mechanics is to avoid the shots of the enemies, destroy the enemies and defeat the boss of each level to continue to the next one. In each level we can pick up powerups to upgrade our shooting power, store all the bombs we can to use them at the most opportune moment and collect all the coins to achieve the highest possible score.
 
-Every coin that you introduce to the game will give you three lives and one bullet of any enemy will less you one, so you have to play very carefully! If you get hitted by an aerial enemy, you will lose one powerup upgrade and you will also get stunned so be aware of the enemies approaching you. Something to have in mind is that all the normal enemies can be obviated but the boss have to be defeated to continue through the game.
-
 It is a dificult game which the difficulty curve is quite marked because, while in the first levels the enemies and bosses will let you some space to have a breath, when the mirror is completed with all the fragments the game becomes a really hell. That's why gunbird scares most of the players past that point, but if you are a player that likes the challenges and do not get the easy way, you will enjoy each level of this game.
 
 A great distinctive of this game is the variety of the characters that bring us new types of shots and specials attacks that we recap below:
@@ -33,6 +31,14 @@ it acquires some remote control star shaped shots which will suit us particularl
 
 ![YuanNang_profile](http://vignette3.wikia.nocookie.net/psikyo/images/5/5c/Yuan-Nang.png/revision/latest/scale-to-width-down/280?cb=20160528015046)
 
+
+Pro tips and useful mechanical knowledge:
+
+1. Every coin that you introduce to the game will give you three lives and one bullet of any enemy will less you one, so you have to play very carefully!
+
+2. If you get hitted by an aerial enemy, you will lose one powerup upgrade and you will also get stunned so be aware of the enemies approaching you.
+
+3. Something to have in mind is that all the normal enemies can be obviated but the boss have to be defeated to continue through the game.
 
 
 ***
