@@ -19,17 +19,17 @@ it acquires some remote control star shaped shots which will suit us particularl
 
 * Valnus: The _basic shot_ of Valnus is one of the best of the game dealing pretty amount of damage and, when we store some _powerups_ it will shoot more parallel lasers that will expand the area of the shot. The _special shot_ deals a huge damage throwing his own firsts, it works especially well against tough enemies. When valnus active the _bomb_ he will shoot lasers in vertical and horizontal direction dealing a lot of damage in a huge area. The only bad is that, when he is activating his bomb, the movility will be significantly reduced.
 
-![Valnus_profile](http://vignette2.wikia.nocookie.net/psikyo/images/9/91/Valnus.png/revision/latest/scale-to-width-down/280?cb=20160528154759)    ![valnus_gameplay](http://oi64.tinypic.com/2l8zuyv.jpg)
+![Valnus_profile](http://oi64.tinypic.com/2repown.jpg)    ![valnus_gameplay](http://oi64.tinypic.com/2l8zuyv.jpg)
 
 
 * Yuan Nang: Su disparo principal es muy parecido al de Marion, son rafagas de rayos que hacen un daño base a los enemigos. Al mejorarlo con powerups, se dispararan más rayos y espadas paralelas a los disparos que mejoran el ancho del ataque. Su ataque especial ataca con su bara realizando un gran daño aunque es poco recomendable su uso dado que es el ataque con menor alcance de todos los personajes. La bomba crea clones de Yuan Nang que se desplazan primero hacia abajo y que abarcan todo el eje horizontal de la pantalla para, despues de un delay, se lanzan hacia arriba causando daño a todos los enemigos con los que se crucen.
 
-![YuanNang_profile](http://vignette3.wikia.nocookie.net/psikyo/images/5/5c/Yuan-Nang.png/revision/latest/scale-to-width-down/280?cb=20160528015046)    ![yuanNang_gameplay](http://oi64.tinypic.com/16leihy.jpg)
+![YuanNang_profile](http://oi63.tinypic.com/2hdwuvs.jpg)    ![yuanNang_gameplay](http://oi64.tinypic.com/16leihy.jpg)
 
 
 * Tetsu: His _basic shots_ are blue concentred laser burst of medium damage. As we pick up _powerups_ we'll enlarge the shots and add some rockets that will deal more damage to the enemies. The _special shot_ are a blast of rockets that will cover much of the screen if we move horizontally. The _bomb_ throw four incendiary bombs that will explode forming vertical fire columns.
 
-![Tetsu_profile](http://vignette2.wikia.nocookie.net/psikyo/images/c/c8/Tetsu.png/revision/latest/scale-to-width-down/280?cb=20160528015046)    ![tetsu_gameplay](http://oi67.tinypic.com/1zv8u21.jpg)
+![Tetsu_profile](http://oi67.tinypic.com/2cifbdx.jpg)    ![tetsu_gameplay](http://oi67.tinypic.com/1zv8u21.jpg)
 
 
 Tips and useful mechanical knowledge:
