@@ -17,12 +17,6 @@ Un gran distintivo de este juego es la variedad de personajes que nos proporcion
 * Yuan Nang: Su disparo principal es muy parecido al de Marion, son rafagas de rayos que hacen un daño base a los enemigos. Al mejorarlo con powerups, se dispararan más rayos y espadas paralelas a los disparos que mejoran el ancho del ataque. Su ataque especial ataca con su bara realizando un gran daño aunque es poco recomendable su uso dado que es el ataque con menor alcance de todos los personajes. La bomba crea clones de Yuan Nang que se desplazan primero hacia abajo y que abarcan todo el eje horizontal de la pantalla para, despues de un delay, se lanzan hacia arriba causando daño a todos los enemigos con los que se crucen.
 
 
-
-Go from area to area, destroying minor enemies, minor bosses, and finally, some interesting major bosses. Each character has a different attack and bombing style of their own. Power-ups happen very quickly. Enemy shots are plentiful, and the environment is target-rich.
-This game offers a nice selection of characters to choose from. You may play as a 13 year-old witch (with a rabbit sidekick) riding a broom stick, a man with a jetpack, a Russian robot, an elf like female, or an old man riding a pedal helicopter. You may hold down the fire button for a few seconds, after which, a low grade special attack will be released upon etting off of the button. Very nice anime-style artwork -- visually appealing. Nice attract mode!
-
-
-
 ## Controls
 
 
