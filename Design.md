@@ -53,6 +53,8 @@ Tips and useful mechanical knowledge:
 
 3. Something to have in mind is that all the normal enemies can be obviated but the boss have to be defeated to continue through the game.
 
+4. If you get hitted, you'll have some time of invulnerability that you can take advantage knock-out enemies or picking up all the _power-ups_ or _bombs_.
+
 
 ***
 
