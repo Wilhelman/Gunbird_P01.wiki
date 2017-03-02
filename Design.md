@@ -48,4 +48,4 @@ Tips and useful mechanical knowledge:
 
 The original arcade machine had two joysticks with eight directions and two buttons for each joystick. The attack button have two attack options. The first one is the basic in touch shoot, notice that you have to press repeatly the button to keep firing. The second one is to press and hold the button to charge a powerfull special attack. Finally the second button is attached to the bomb.
 
-You can found the [original operator's manual](https://www.arcade-museum.com/manuals-videogames/G/Gunbird.pdf) here.
+You can found the original operator's manual [here](https://www.arcade-museum.com/manuals-videogames/G/Gunbird.pdf).
