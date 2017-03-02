@@ -2,11 +2,11 @@
 
 ![Gunbird_logo](http://vignette1.wikia.nocookie.net/fictionalcrossover/images/7/73/Gunbird_logo.png/revision/latest?cb=20150407124404)
 
-_Gunbird_ was a game published and developed by Psikyo. It was released in 1994 for arcades but it didn’t arrived to U.S. until March 2003 with the name of Mobile Light Force. The game belongs to the vertically scrolling shoot'em up genre and has both single-player and two-player cooperative modes.
+_Gunbird_ was a game published and developed by _Psikyo_. It was released in 1994 for arcades but it didn’t arrived to U.S. until March 2003 with the name of _Mobile Light Force_. The game belongs to the vertically scrolling shoot'em up genre and has both single-player and two-player cooperative modes.
 
-Since its release the game has been published in different kind of platforms such as Sega Saturn, PlayStation and Steam among others. Later on _Gunbird 2_ was published in 1998 followed by a Gunbird Special Edition released in 2004-05.  
+Since its release the game has been published in different kind of platforms such as Sega Saturn, PlayStation and Steam among others. Later on _Gunbird 2_ was published in 1998 followed by a _Gunbird Special Edition_ released in 2004-05.  
 
-The game allows you to choose between five different characters, each one with its own skills and powers. The objective of the game is to obtain the four shards of a magic mirror in order to get a wish once they are all assembled. They will fight against The Trump (a group of three pirates) for the fragments of the mirror.
+The game allows you to choose between five different characters, each one with its own skills and powers. The objective of the game is to obtain the four shards of a magic mirror in order to get a wish once they are all assembled. They will fight against _The Trump_ (a group of three pirates) for the fragments of the mirror.
 
 There two loop with seven levels each. The four shards of the mirror are obtained in the first four levels (which are randomly selected) and the wish is made once the player has completed three extra levels. In the end of each level you’ll have one boss to beat and a piece of the main plot is revealed. But in the second loop the difficult is increased and stroy plot is removed.
 
