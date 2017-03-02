@@ -14,15 +14,22 @@ This game have a total of 8 levels, 5 of them are chosen randomly and you end up
 Gunbird it’s a game that it’s easy in the start, but the bosses are more powerful and they get more forms.
 
 -Level Castle: This is the easiest level, although the difficulty increase when you have to fight this level boss.
+
 -Level Sea/Ocean: 
+
 -Level Train Station: 
+
 -Level Jungle/forest: 
+
 -Level ??
+
 
 Then when you get the mirror you play 3 more levels. Those levels have major difficulty and the bosses have more forms.
 
--Level Maya temple 1: 
+-Level Maya temple 1:
+
 -Level Maya temple 2:
+
 -Level Maya temple 3:
 
 
