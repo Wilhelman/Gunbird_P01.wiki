@@ -18,7 +18,7 @@ It is a difficult game but, if we take look to the difficulty curve, we realize 
 
 A great distinctive of this game is the variety of the characters that bring us new types of shots and specials attacks that we recap below:
 
-* **Ash:** _Ash_'s _basic shot_ is a laser burst that deals medium damage witch we can upgrade picking up _power-ups_ to increase the number of lasers, the total size of the burst and an additional projectile that looks like an energy pulse. His _special attack_ will shoot one big ball of energy that will explode and spread in little bullets that will hurt the first enemy impacted and all the enemies behind the first one. The _bomb_ is a huge explosion that will not only hurt almost every enemy but will protect us from all the shots in the blast radius.
+* **Ash:** _Ash_'s _basic shot_ is a laser burst that deals medium damage which we can upgrade picking up _power-ups_ to increase the number of lasers, the total size of the burst and an additional projectile that looks like an energy pulse. His _special attack_ will shoot one big ball of energy that will explode and spread in little bullets that will hurt the first enemy impacted and all the enemies behind the first one. The _bomb_ is a huge explosion that will not only hurt almost every enemy but will protect us from all the shots in the blast radius.
 
 ![Ash_profile](http://oi67.tinypic.com/54dlxd.jpg)    ![Ash_gameplay](http://oi64.tinypic.com/miju3p.jpg)
 
