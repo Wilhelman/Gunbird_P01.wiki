@@ -28,5 +28,8 @@ Then when you get the mirror you play 3 more levels. Those levels have major dif
 
 ### **Items**
 
- Imagen--power-ups Power-ups “P”--Increase the power attack until 3 times. Give 2000 points.
-
+|Image|Name|description|
+|------|-------|------|
+|Imagen power-ups|Power-ups “P”|Increase the power attack until 3 times. Give 2000 points.|
+|Imagen bombs|Bombs “B”|You receive one especial attack shot.|
+|Imagen coins|Coin|The coins appears after breaking some objects in the levels. Give 200 points.|
