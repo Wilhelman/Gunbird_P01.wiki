@@ -1,6 +1,6 @@
 ## **Narrative structure**
 
-In _Gunbird_ you can fine different adventures who wants to obtain the magic mirror that can fulfil you one wish. They all want their dreams come true, but that won’t be easy because a band of pirates called “The Trump” which the adventurers will fight against. Each character have two wishes which wears you into different ending, and two additional endings, for couple, if you play with a friend.
+In _Gunbird_ you can fine different adventures who wants to obtain the magic mirror that can fulfil you one wish. They all want their dreams come true, but that won’t be easy because a band of pirates called _The Trump_ which the adventurers will fight against. Each character have two wishes which wears you into different ending, and two additional endings, for couple, if you play with a friend.
 You will be on de skin of the character of your election and fight for been able to get de mirror and have a wish come true. You must defeat the bosses in order to be awarded with it, if you are not stronger enough your dreams won’t become true.
 
 ***
