@@ -1,3 +1,9 @@
+## **narr**
+
+|TituloTabla|tablados|
+|------|-------|
+|info|info|
+
 ## **Gameplay**
 
 _Gunbird_ is a vertical scroll shooter aswell cataloged as bullet hell with simple mechanics in which good reflexes are highly rewarded. The main mechanics is to avoid the shots of the enemies, destroy the enemies and defeat the boss of each level to continue to the next one. In each level we can pick up powerups to upgrade our shooting power, store all the bombs we can to use them at the most opportune moment and collect all the coins to achieve the highest possible score.
