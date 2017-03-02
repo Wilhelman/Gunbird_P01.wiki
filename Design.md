@@ -1,4 +1,4 @@
-|mimimi|momomogggg|
+|IMAGE|NAME|DESCRIPTION|STAGES|
 |------|------|
 
 
