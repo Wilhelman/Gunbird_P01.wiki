@@ -40,7 +40,7 @@ She'll attack with his staff as a _special attack_ dealing a huge damage althoug
 ![YuanNang_profile](http://oi63.tinypic.com/2hdwuvs.jpg)    ![yuanNang_gameplay](http://oi64.tinypic.com/16leihy.jpg)
 
 
-* **Tetsu:** His _basic shots_ are blue concentred laser burst of medium damage. As we pick up _power-ups_ we'll enlarge the shots and add some rockets that will deal more damage to the enemies. The _special shot_ is a blast of rockets that will cover much of the screen if we move horizontally. The _bomb_ throws four incendiary bombs that will explode forming vertical fire columns.
+* **Tetsu:** His _basic shots_ are blue concentred laser burst of medium damage. As we pick up _power-ups_ we'll enlarge the shots and add some rockets that will deal more damage to the enemies. The _special shot_ is a blast of rockets that will cover much of the screen if we move horizontally. The _bomb_ throws four incendiary charges that will explode forming vertical fire columns.
 
 ![Tetsu_profile](http://oi67.tinypic.com/2cifbdx.jpg)    ![tetsu_gameplay](http://oi67.tinypic.com/1zv8u21.jpg)
 
