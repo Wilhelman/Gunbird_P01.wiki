@@ -5,7 +5,7 @@ You will be on de skin of the character of your election and fight for been able
 
 ***
 
-## **Analysis of each level**+
+## **Analysis of each level**
 
 This game have a total of 8 levels, 5 of them are chosen randomly and you end up playing 4. After getting the mirror, you play 3, those does not change, they are every time equal.
 
