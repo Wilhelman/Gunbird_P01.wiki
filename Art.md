@@ -4,3 +4,5 @@ In _Gunbird_ you can fine different adventures who wants to obtain the magic mir
 You will be on de skin of the character of your election and fight for been able to get de mirror and have a wish come true. You must defeat the bosses in order to be awarded with it, if you are not stronger enough your dreams won’t become true.
 
 ***
+
+## **Analysis of each level**
