@@ -2,7 +2,7 @@
 
 _Gunbird_ is a _shoot’em up_ game with the popular vertical scrolling at that time. It also belongs to the _bullet hell_ category as there are a lot of enemies and projectiles in the screen to be dodged. 
 
-Although this game did recieve positive critcs, it is not considered a piece of innovation as it’s just another _shoot’em up_ with nothing new to mention form others at that time. In the 90's the _shoot'em up_ genre was very popular and a lot of similar games came up in a very short period of time. Gunbird takes a lot of things from the other Pskyo's titles such as _Striker 1945_ (1995) and Samurai Aces (1993). In fact, the power-up icons are the same that appear in Striker 1945. Another similar game are _Shikigami no Shiro_ (Alfa System, 2001), _Raiden Fighters_ (Seibu Kaihatsu, 1996), _Touhou_ (ZUN, 1996) or _Aero Fighters_ (Video System, 1992).
+Although this game did receive positive critics, it is not considered a piece of innovation as it’s just another _shoot’em up_ with nothing new to mention form others at that time. In the 90's the _shoot'em up_ genre was very popular and a lot of similar games came up in a very short period of time. Gunbird takes a lot of things from the other Pskyo's titles such as _Striker 1945_ (1995) and Samurai Aces (1993). In fact, the power-up icons are the same that appear in Striker 1945. Another similar game are _Shikigami no Shiro_ (Alfa System, 2001), _Raiden Fighters_ (Seibu Kaihatsu, 1996), _Touhou_ (ZUN, 1996) or _Aero Fighters_ (Video System, 1992).
 
 ![](http://museodelvideojuego.com/wp-content/uploads/2008/11/aero-fighters-002.png)
 ![](http://www.vizzed.com/videogames/mame/screenshot/Samurai%20Aces%20(World)-3.png)
