@@ -40,3 +40,7 @@ Level Maya temple 3:
 |Imagen power-ups|Power-ups “P”|Increase the power attack until 3 times. Give 2000 points.|
 |Imagen bombs|Bombs “B”|You receive one especial attack shot.|
 |Imagen coins|Coin|The coins appears after breaking some objects in the levels. Give 200 points.|
+
+### **Enemies and Bosses**
+
+
