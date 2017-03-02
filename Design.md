@@ -1,4 +1,4 @@
-## **narr**
+## **Narrative structure**
 
 |TituloTabla|tablados|
 |------|-------|
