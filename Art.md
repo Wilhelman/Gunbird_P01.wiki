@@ -5,4 +5,28 @@ You will be on de skin of the character of your election and fight for been able
 
 ***
 
-## **Analysis of each level**
+## **Analysis of each level**+
+
+This game have a total of 8 levels, 5 of them are chosen randomly and you end up playing 4. After getting the mirror, you play 3, those does not change, they are every time equal.
+
+### **Difficulty**
+
+Gunbird it’s a game that it’s easy in the start, but the bosses are more powerful and they get more forms.
+
+	Level Castle: This is the easiest level, although the difficulty increase when you have to fight this level boss.
+	Level Sea/Ocean: 
+	Level Train Station: 
+	Level Jungle/forest: 
+	Level ??
+
+Then when you get the mirror you play 3 more levels. Those levels have major difficulty and the bosses have more forms.
+
+	Level Maya temple 1: 
+	Level Maya temple 2:
+	Level Maya temple 3:
+
+
+### **Items**
+
+ Imagen--power-ups Power-ups “P”--Increase the power attack until 3 times. Give 2000 points.
+
