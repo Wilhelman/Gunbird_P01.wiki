@@ -63,17 +63,22 @@ Level Maya temple 3:
 |i|Mini red turret|Shoots you a small bullet.|Forest Level|
 |i|Orange TRUMP’s robot|It has 4 canons, two multiple canons in its (?) arms and two more in its shoulders. The arms canons shoot forward three small bullets and the two others shoot three big bullets in diagonal.|Forest Level|
 |i|Helix turret|It has one canon and shots to you 1 bullet.|Forest Level|
-|i|Boss Mechanic Tank (Form 1)|It has 3 fire points.
-The main canon is in the centre of the tank. It shoots burst in fan form. The two other canons are in the each side. It has 5 canons and shoot aiming you.|Forest Level|
+|i|Boss Mechanic Tank (Form 1)|It has 3 fire points. The main canon is in the centre of the tank. It shoots burst in fan form. The two other canons are in the each side. It has 5 canons and shoot aiming you.|Forest Level|
 |i|Boss Mechanic Flying tank (like a drone) (Form 2)|It starts to fly with for helix. Now it has 7 fire points situated in the centre. All of them shoots aiming you. The lateral canons shoots small bullets and the main canon, (cal posar shoots de nou?) big bullets in a fun pattern. When you damage it enough appears 4 more canon in the helix points. They shoot in a cross pattern.|Forest Level|
 
 |IMAGE|NAME|DESCRIPTION|STAGES|
 |------|------|------|------|
 |i|Metallic hot air balloon|Now this enemy attacks you. It shoots with its 4 canons in burst of two.|Train Level|
-|i||||
-|i||||
-|i||||
-|i||||
+|i|Green human robot|It shoots to you with two shoulder canons and with its two other canons in the arms.|Train Level|
+|i|House canon|Shoots one small bullet.|Train Level|
+|i|Rooftop four-canon turret|It shoots a burst of 2 small bullets aiming you.|Train Level|
+|i|Rooftop two-canon turret|It shoots a burst of a small bullet aiming you.|Train Level|
+|i|Red Helix|It aims you and shoots one small bullet.|Train Level|
+|i|Small Helix turret|It shoots to you a small bullet|Train Level|
+|i|Boss first carriage: TRUMP’s three humanoid robots|Blue attacks first, in its shoulders has two canons that shoots a burst in diagonal each one. In the arms has also canons which shoots small bullets.  Secondly, attacks the bronze robot.  The attack of the arms’ canons are the same as the blue robot. Only change the shoulder canons which shoot a burst of big bullets in circle pattern.  Finally is the turn of the orange human robot. The cadence of the burst are higher and the velocity of the bullets too. The shoulder shoots a big bullets whit high cadence and aiming to you.|Train Level|
+|i|Boss second carriage: Turret-rooftop|There are 6 two canon turret and 2 machine guns. The two canon turret shoots a pair of bursts of two bullets each one. The machines gun shoot a burst aiming you whit a higher cadence of big bullets.|Train Level|
+|i|Boss third carriage: 6 single canons|Burst of two bullets for each one.|Train Level|
+|i|Boss final form: Locomotive robot|It appears from the train engine. It has 12 canons. Four in the chest and the other 8 in the fists, 4 for each one. The chest canons shoot big and small bullets in burst of 2. The fists attacks goes with a punch first and then shoots a burst with a circle pattern. Finally, when you destroy the robot its head turn to a machine gun and shots a burst in spiral form.|Train Level|
 
 ***
 
