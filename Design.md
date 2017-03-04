@@ -55,6 +55,26 @@ Level Maya temple 3:
 |i|Boss mechanical turret (form 1)|It shoots in three different ways. 1. A grey ring shoots a lot of small bullets that follow you. 2. The two central canon fire two big bullets each time. 3. Two lateral canons shoot big bullets in diagonal.|Castle level|
 |i|Boss Giant Knight (form 2)|This final boss has a circular movement. It shoots bullets in a fan pattern from his head, shield and lance.|Castle level|
 
+|IMAGE|NAME|DESCRIPTION|STAGES|
+|------|------|------|------|
+|i|Metallic fly|This enemy acts like a collide object.|Forest Level|
+|i|Fix red turret|It’s a not-moving turret. It has a multiple canon and it shoots small bullets.|Forest Level|
+|i|Flying robotic ship|It has two lateral canons which shoots small bullets in circle form.|Forest Level|
+|i|Mini red turret|Shoots you a small bullet.|Forest Level|
+|i|Orange TRUMP’s robot|It has 4 canons, two multiple canons in its (?) arms and two more in its shoulders. The arms canons shoot forward three small bullets and the two others shoot three big bullets in diagonal.|Forest Level|
+|i|Helix turret|It has one canon and shots to you 1 bullet.|Forest Level|
+|i|Boss Mechanic Tank (Form 1)|It has 3 fire points.
+The main canon is in the centre of the tank. It shoots burst in fan form. The two other canons are in the each side. It has 5 canons and shoot aiming you.|Forest Level|
+|i|Boss Mechanic Flying tank (like a drone) (Form 2)|It starts to fly with for helix. Now it has 7 fire points situated in the centre. All of them shoots aiming you. The lateral canons shoots small bullets and the main canon, (cal posar shoots de nou?) big bullets in a fun pattern. When you damage it enough appears 4 more canon in the helix points. They shoot in a cross pattern.|Forest Level|
+
+|IMAGE|NAME|DESCRIPTION|STAGES|
+|------|------|------|------|
+|i|Metallic hot air balloon|Now this enemy attacks you. It shoots with its 4 canons in burst of two.|Train Level|
+|i||||
+|i||||
+|i||||
+|i||||
+
 ***
 
 ## **Gameplay**
