@@ -55,6 +55,7 @@ Level Maya temple 3:
 |i|Boss mechanical turret (form 1)|It shoots in three different ways. 1. A grey ring shoots a lot of small bullets that follow you. 2. The two central canon fire two big bullets each time. 3. Two lateral canons shoot big bullets in diagonal.|Castle level|
 |i|Boss Giant Knight (form 2)|This final boss has a circular movement. It shoots bullets in a fan pattern from his head, shield and lance.|Castle level|
 
+***
 
 ## **Gameplay**
 
