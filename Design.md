@@ -95,10 +95,17 @@ Level Maya temple 3:
 
 |IMAGE|NAME|DESCRIPTION|STAGES|
 |------|------|------|------|
-|i||||
-|i||||
-
-|i||||
+|i|Sea Level|Now this enemy attacks you. It shoots with its 4 canons in burst of two.|Sea Level|
+|i|Zeppelin shaped bomb|This enemy acts like a collide object|Sea Level|
+|i|Canon cylindrical turret|It follows your movement and shoots one bullet to you.|Sea Level|
+|i|Sea turret|It has two canons, they shoot small bullets but a high cadence and they move fast following a circle pattern.|Sea Level|
+|i|Battleship|It has 6 canons, two in the centre that shoots two big bullet to you. The other canons shoot a small bullet.|Sea Level|
+|i|TRUMP’s flying blue robot|It has 3 fire points, two in the extremes and the main in the centre of the ship. The extreme canons shoot a burst of small bullets. The main canon shoot 4 big bullets to you.|Sea Level|
+|i|Boss firs part|Composed for 6 two canon turrets and three more canons (each one whit two vents). These shoot burst of two bug bullets with high cadence|Sea Level|
+|i|Boos Second part|There are two two canon turrets, two canons (each one whit two vents) and finally a kind of cross which has three fire points. Each one whit two vents and shoot bursts of 3 small bullets.|Sea Level|
+|i|Boss third part|A structure that has three fire points, the main canon in the centre and two more in the laterals. The main shoots bursts of four big bullets and the other two shoot big bullets too but in bursts of 2.|Sea Level|
+|i|Boss final form: Robotic raven|It has five canons in each wing that shoot bursts of 2 small bullets. It does it with a big cadence and very fast. 
+When you destroy these 10 canons you have to beat 5 more. One in the centre of the robotic bird and the other for in the wings top.|Sea Level|
 
 
 ***
