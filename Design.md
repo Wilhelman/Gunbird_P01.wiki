@@ -104,8 +104,7 @@ Level Maya temple 3:
 |i|Boss firs part|Composed for 6 two canon turrets and three more canons (each one whit two vents). These shoot burst of two bug bullets with high cadence|Sea Level|
 |i|Boos Second part|There are two two canon turrets, two canons (each one whit two vents) and finally a kind of cross which has three fire points. Each one whit two vents and shoot bursts of 3 small bullets.|Sea Level|
 |i|Boss third part|A structure that has three fire points, the main canon in the centre and two more in the laterals. The main shoots bursts of four big bullets and the other two shoot big bullets too but in bursts of 2.|Sea Level|
-|i|Boss final form: Robotic raven|It has five canons in each wing that shoot bursts of 2 small bullets. It does it with a big cadence and very fast. 
-When you destroy these 10 canons you have to beat 5 more. One in the centre of the robotic bird and the other for in the wings top.|Sea Level|
+|i|Boss final form: Robotic raven|It has five canons in each wing that shoot bursts of 2 small bullets. It does it with a big cadence and very fast. When you destroy these 10 canons you have to beat 5 more. One in the centre of the robotic bird and the other for in the wings top.|Sea Level|
 
 
 ***
