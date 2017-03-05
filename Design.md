@@ -93,6 +93,14 @@ Level Maya temple 3:
 |i|Boss third carriage: 6 single canons|Burst of two bullets for each one.|Train Level|
 |i|Boss final form: Locomotive robot|It appears from the train engine. It has 12 canons. Four in the chest and the other 8 in the fists, 4 for each one. The chest canons shoot big and small bullets in burst of 2. The fists attacks goes with a punch first and then shoots a burst with a circle pattern. Finally, when you destroy the robot its head turn to a machine gun and shots a burst in spiral form.|Train Level|
 
+|IMAGE|NAME|DESCRIPTION|STAGES|
+|------|------|------|------|
+|i||||
+|i||||
+
+|i||||
+
+
 ***
 
 ## **Gameplay**
