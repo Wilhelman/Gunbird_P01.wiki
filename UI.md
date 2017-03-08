@@ -4,3 +4,7 @@ When you press start, the character selection screen is displayed, where there i
 
 
 The disposition of information _in-game_ is the following: In the upper left corner we can found the score of the first player and below the available lives, if we go to the right of this, there will be the score of the second player and below the number of lives or, in case of playing alone, invites to join the game. The lower left corner shows the number of bombs we have and, finally, the lower right corner will indicate the number of coins that we have introduced in the machine.
+
+
+When all your lives are finished, the whole window darkens and a counter appears 9 and an invitation to continue playing. 
+If this counter is over we will return to the main sequence.
