@@ -25,6 +25,7 @@ This game have a total of 8 levels, 5 of them are chosen randomly and you end up
 ### **Difficulty**
 
 The difficulty of this game works in the following way. We got to play 4 of the 5 randomly levels, these increase the difficulty according to the order in which they appear. This means that the order is important and mark the difficulty of the random levels. At last we have 3 more levels, these don’t have a change. They are equal all the time.
+
 At the moment you conclude the game and you play it again (without turning it out), it increases the difficulty of the levels with the same conditions described above. The enemies will be harder to deal with and the shots will be faster and more uneasy to dodge.
 
 ### **Items**
