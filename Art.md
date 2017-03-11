@@ -8,7 +8,7 @@ Gunbird is a game that mixes a lot of different styles and themes in a way that 
 
 On the one hand, he first four levels of the game are random so the art doesn’t play an important role when it comes to convey a mood to the player. This means that the visual narrative of the game isn’t achieved with the art but with story explained through the dialogues. On the other hand, the last three levels have the same mood and they really convey a feeling of continuity and you know you’re in the final and most difficult part of the game.
 
-Overall all the levels have the same style and colour saturation but they differ from each other in details.In fact, in the second loop of the game there's a colour change in all the levels to indicate that the difficulty has been increased. 
+Overall all the levels have the same style and colour saturation but they differ from each other in details. In fact, in the second loop of the game there's a colour change in all the levels to indicate that the difficulty has been increased. 
 
 On the next lines we’ll describe each level style in order to understand how their art impact de final game.
 
