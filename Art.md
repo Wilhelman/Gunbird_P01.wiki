@@ -29,3 +29,6 @@ The main colours are grey and brown with little saturation and the enemies have 
 The level starts in a city and then you find a train which is moving and shooting. Here we can find a contrast between the old city and the robotic elements such as the boss and enemies. The boss follows a similar palette colour as the city but it clearly doesn’t have the same theme of the level. 
 
 
+### Sea level
+
+
