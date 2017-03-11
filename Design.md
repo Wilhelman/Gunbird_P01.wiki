@@ -38,7 +38,7 @@ _CASTLE LEVEL_
 
 |IMAGE|NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
 |------|------|------|------|------|------|
-| ![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Castle/air%20ballon%201.png?raw=true) |   Metallic hot air balloon|This enemy doesn’t attack you with bullets (only castle level). Instead it tries to collide with you so you lose a _power-up_ or a bomb.| Castle level |
+| ![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Castle/air%20ballon%201.png?raw=true) |   Metallic hot air balloon|This enemy doesn’t attack you with bullets (only castle level). Instead it tries to collide with you so you lose a _power-up_ or a bomb.| Castle level |20|500|
 |i|4 canon ground turret|It’s a not-moving turret with 4 canons that rotate while shooting bullets in a flower based pattern.|Castle level|
 |i|2 canon ground turret|It’s a not-moving turret with 2 canons located in the castle walls. It follows your movement but doesn’t do anything (castle level)|Castle level|
 |i|1 canon ground cylindrical turret.|It’s a not-moving turret with 1 canon. It follows your movement but doesn’t do anything (castle level)|Castle level|
