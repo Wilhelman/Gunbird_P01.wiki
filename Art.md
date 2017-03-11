@@ -31,4 +31,7 @@ The level starts in a city and then you find a train which is moving and shootin
 
 ### Sea level
 
+The main colours are blue and grey with low saturation and similar tones. In this level the contrast between natural elements and industrial ones are not very accentuated as the sea is presented more as a war zone than an organic environment.
+
+This level also follows a futuristic naval style with mechanical ships and futuristic robots as the second form of the boss which is a giant robotic bird. 
 
