@@ -106,7 +106,7 @@ _MAYA'S FINAL LEVEL_
 
 |IMAGE|NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
 |------|------|------|------|------|------|
-|![mayasBall](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Final%20Maya%20Level/bola_Atacante.png?raw=true)|Maya Ball|This is an easy enemy to deal with. It only have two stances, preparing an attack and shoting it. Is an aerial enemy so he stun and remove one _power-up_ if he collide with your character.|Maya's second & Maya's final stage|UNK|UNK|
+|![mayasBall](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Final%20Maya%20Level/mayaball.png?raw=true)|Maya Ball|This is an easy enemy to deal with. It only have two stances, preparing an attack and shoting it. Is an aerial enemy so he stun and remove one _power-up_ if he collide with your character. He will shoot three balls of energy in a cone.|Maya's second & Maya's final stage|500|4|
 
 
 ***
