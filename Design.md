@@ -28,9 +28,9 @@ At the moment you conclude the game and you play it again (without turning it ou
 
 |IMAGE|NAME|DESCRIPTION|SCORE POINTS|
 |------|-------|------|------|
-|Imagen power-ups|Power-ups “P”|Increase the power attack until 3 times.|2000|
-|Imagen bombs|Bombs “B”|You receive one especial attack shot.|2000|
-|Imagen coins|Coin|The coins appear after breaking some objects in the levels.|200|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Items/powerup.png?raw=true)|Power-ups “P”|Increase the power attack until 3 times.|2000|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Items/bomb%20pickup.png?raw=true)|Bombs “B”|You receive one especial attack shot.|2000|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Items/coin.png?raw=true)|Coin|The coins appear after breaking some objects in the levels.|200|
 
 ### **Enemies and Bosses**
 
