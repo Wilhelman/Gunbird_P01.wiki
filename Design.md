@@ -2,12 +2,18 @@
 
 In _Gunbird_ you can fine different adventures who wants to obtain the magic mirror that can fulfil you one wish. They all want their dreams come true, but that won’t be easy because a band of pirates called _The Trump_, which the adventurers will fight against. Each character have two wishes which wears you into different ending, and two additional endings, for couple, if you play with a friend.
 You will be on de skin of the character of your election and fight for been able to get de mirror and have a wish come true. You must defeat the bosses in order to be awarded with it, if you are not stronger enough your dreams won’t become true.
+|NAME|IMAGE|DESCRIPTION|
+|------|-------|-------|
+|Marion|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Narrative/1648285-marion.gif?raw=true)|She is a 13 years old witch from England and she is accompanied by fluffy rabbit called Pom-Pom. She really likes to have fun and better if it’s accompanied with a bit of violence. Often, she treats poorly Pom-Pom. Her goal is became an adult because it seems that witches are more powerful when they are adults.|
+|Yuan-Nang|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Narrative/1648288-yaun_nang.gif?raw=true)|She is a stronger fighter from China. Her design is influenced by Sun Wukong, also known as Monkey King and form the Chinese classical novel _Journey to the west_. She is not really interested in making a wish, she only wants to fight up monsters and destroy things.|
+|Valnus|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Narrative/1648287-valnus.gif?raw=true)|Is a robot created in Russia working under the orders of the Communist. He have the mission of taking the wish his superior’s ordered. He secretly want to be a human and stop following orders from his communist overlords.|
+
 
 Marion: She is a 13 years old witch from England and she is accompanied by fluffy rabbit called Pom-Pom. She really likes to have fun and better if it’s accompanied with a bit of violence. Often, she treats poorly Pom-Pom. Her goal is became an adult because it seems that witches are more powerful when they are adults.
 
 Yuan-Nang: She is a stronger fighter from China. Her design is influenced by Sun Wukong, also known as Monkey King and form the Chinese classical novel _Journey to the west_. She is not really interested in making a wish, she only wants to fight up monsters and destroy things.
 
-Valunts: Is a robot created in Russia working under the orders of the Communist. He have the mission of taking the wish his superior’s ordered. He secretly want to be a human and stop following orders from his communist overlords.
+Valnus: Is a robot created in Russia working under the orders of the Communist. He have the mission of taking the wish his superior’s ordered. He secretly want to be a human and stop following orders from his communist overlords.
 
 Ash: He is a 28 years old man from Germany who turns out to be a pedophile. He takes a disturbing interest in Marion if you choose them in the two player mode.
 
