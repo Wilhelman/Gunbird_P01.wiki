@@ -72,11 +72,11 @@ _CITY LEVEL_
 |------|------|------|------|------|------|
 |![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Castle/air%20ballon%201.png?raw=true)|Metallic hot air balloon|Now this enemy attacks you. It shoots with its 4 canons in burst of two.|Train Level|
 |![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Train/Green%20human%20robot.png)|Green human robot|It shoots to you with two shoulder canons and with its two other canons in the arms.|City Level|
-|i|House canon|Shoots one small bullet.|City Level|
-|i|Rooftop four-canon turret|It shoots a burst of 2 small bullets aiming you.|City Level|
-|i|Rooftop two-canon turret|It shoots a burst of a small bullet aiming you.|City Level|
-|i|Red Helix|It aims you and shoots one small bullet.|City Level|
-|i|Small Helix turret|It shoots to you a small bullet|City Level|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Train/House%20canon.png)|House canon|Shoots one small bullet.|City Level|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Train/Rooftop%20four-canon%20turret.png)|Rooftop four-canon turret|It shoots a burst of 2 small bullets aiming you.|City Level|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Train/Rooftop%20two-canon%20turret.png)|Rooftop two-canon turret|It shoots a burst of a small bullet aiming you.|City Level|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Train/Red%20Helix.png)|Red Helix|It aims you and shoots one small bullet.|City Level|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Train/Small%20Helix%20turret.png)|Small Helix turret|It shoots to you a small bullet|City Level|
 |i|Boss first carriage: TRUMP’s three humanoid robots|Blue attacks first, in its shoulders has two canons that shoots a burst in diagonal each one. In the arms has also canons which shoots small bullets.  Secondly, attacks the bronze robot.  The attack of the arms’ canons are the same as the blue robot. Only change the shoulder canons which shoot a burst of big bullets in circle pattern.  Finally is the turn of the orange human robot. The cadence of the burst are higher and the velocity of the bullets too. The shoulder shoots a big bullets whit high cadence and aiming to you.|City Level|
 |i|Boss second carriage: Turret-rooftop|There are 6 two canon turret and 2 machine guns. The two canon turret shoots a pair of bursts of two bullets each one. The machines gun shoot a burst aiming you whit a higher cadence of big bullets.|City Level|
 |i|Boss third carriage: 6 single canons|Burst of two bullets for each one.|City Level|
