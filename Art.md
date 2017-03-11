@@ -10,6 +10,9 @@ On the one hand, he first four levels of the game are random so the art doesn’
 
 Overall all the levels have the same style and colour saturation but they differ from each other in details. In fact, in the second loop of the game there's a colour change in all the levels to indicate that the difficulty has been increased. 
 
+![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Art/Comparison2.PNG?raw=true)
+![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Art/Comparation1.PNG?raw=true)
+
 On the next lines we’ll describe each level style in order to understand how their art impact de final game.
 
 ### Castle level
@@ -18,11 +21,16 @@ This level uses some warm colours but grey and green predominate in all the leve
 
 The game follows a medieval theme so it has a lot of traditional elements such as a castle with its walls, soldiers, paths, and grass among other things. They game starts in a path that goes through the grass, trees and a river and leads you to the main area which is the castle. The boss also uses the same them as it is represented as a giant knight with a shield and a lance. 
 
+![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Art/Castle_Level.PNG?raw=true)
+![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Art/Soldiers.PNG?raw=true)
+
 ### Forest level
 
 The main colours here are green and brown and there’s a lot of contrast between the background and the enemies.  
 
 This is one of the levels that combine a natural environment along with industrial elements that appear under the trees as you move forward through the level. There’s also a lot of contrast between the boss and the forest as the boss is a giant red robot that has nothing to do with the forest.
+
+![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Art/Forest_Level.PNG?raw=true)
 
 ### City  level
 
@@ -30,6 +38,7 @@ The main colours are grey and brown with little saturation and the enemies have 
 
 The level starts in a city and then you find a train which is moving and shooting. Here we can find a contrast between the old city and the robotic elements such as the boss and enemies. The boss follows a similar palette colour as the city but it clearly doesn’t have the same theme of the level. 
 
+![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Art/City_Level.PNG?raw=true)
 
 ### Sea level
 
