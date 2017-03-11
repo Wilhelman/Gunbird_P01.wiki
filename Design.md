@@ -70,7 +70,7 @@ _TRAIN LEVEL_
 
 |IMAGE|NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
 |------|------|------|------|------|------|
-|i|Metallic hot air balloon|Now this enemy attacks you. It shoots with its 4 canons in burst of two.|Train Level|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Castle/air%20ballon%201.png?raw=true)|Metallic hot air balloon|Now this enemy attacks you. It shoots with its 4 canons in burst of two.|Train Level|
 |i|Green human robot|It shoots to you with two shoulder canons and with its two other canons in the arms.|Train Level|
 |i|House canon|Shoots one small bullet.|Train Level|
 |i|Rooftop four-canon turret|It shoots a burst of 2 small bullets aiming you.|Train Level|
