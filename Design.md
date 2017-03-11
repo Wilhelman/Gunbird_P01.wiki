@@ -43,8 +43,8 @@ _CASTLE LEVEL_
 
 |IMAGE|NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
 |------|------|------|------|------|------|
-| ![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Castle/air%20ballon%201.png?raw=true) |   Metallic hot air balloon|This enemy doesn’t attack you with bullets (only castle level). Instead it tries to collide with you so you lose a _power-up_ or a bomb.| Castle level |25|500|
-|i|4 canon ground turret|It’s a not-moving turret with 4 canons that rotate while shooting bullets in a flower based pattern.|Castle level|
+| ![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Castle/air%20ballon%201.png?raw=true) |   Metallic hot air balloon|This enemy attacks you. It shoots with its 4 canons in burst of two.| Castle level City level|25|500|
+|i|4 canon ground turret.|It’s a not-moving turret with 4 canons that rotate while shooting bullets in a flower based pattern.|Castle level|
 |i|2 canon ground turret|It’s a not-moving turret with 2 canons located in the castle walls. It follows your movement but doesn’t do anything (castle level)|Castle level|
 |i|1 canon ground cylindrical turret.|It’s a not-moving turret with 1 canon. It follows your movement but doesn’t do anything (castle level)|Castle level|
 |i|Zeppelin shaped bomb|It flies in a set of 4 to you in two possible patterns. The first goes from left to right in a diagonal queue. In the second pattern the whole set appears on the right in the same point and then they separate and form an horizontal line that moves to you. This enemy acts like a collide object.|Castle level|5|200|
@@ -66,21 +66,21 @@ _FOREST LEVEL_
 |i|Boss Mechanic Tank (Form 1)|It has 3 fire points. The main canon is in the centre of the tank. It shoots burst in fan form. The two other canons are in the each side. It has 5 canons and shoot aiming you.|Forest Level|
 |i|Boss Mechanic Flying tank (like a drone) (Form 2)|It starts to fly with for helix. Now it has 7 fire points situated in the centre. All of them shoots aiming you. The lateral canons shoots small bullets and the main canon, (cal posar shoots de nou?) big bullets in a fun pattern. When you damage it enough appears 4 more canon in the helix points. They shoot in a cross pattern.|Forest Level|
 
-_TRAIN LEVEL_
+_CITY LEVEL_
 
 |IMAGE|NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
 |------|------|------|------|------|------|
 |![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Castle/air%20ballon%201.png?raw=true)|Metallic hot air balloon|Now this enemy attacks you. It shoots with its 4 canons in burst of two.|Train Level|
-|i|Green human robot|It shoots to you with two shoulder canons and with its two other canons in the arms.|Train Level|
-|i|House canon|Shoots one small bullet.|Train Level|
-|i|Rooftop four-canon turret|It shoots a burst of 2 small bullets aiming you.|Train Level|
-|i|Rooftop two-canon turret|It shoots a burst of a small bullet aiming you.|Train Level|
-|i|Red Helix|It aims you and shoots one small bullet.|Train Level|
-|i|Small Helix turret|It shoots to you a small bullet|Train Level|
-|i|Boss first carriage: TRUMP’s three humanoid robots|Blue attacks first, in its shoulders has two canons that shoots a burst in diagonal each one. In the arms has also canons which shoots small bullets.  Secondly, attacks the bronze robot.  The attack of the arms’ canons are the same as the blue robot. Only change the shoulder canons which shoot a burst of big bullets in circle pattern.  Finally is the turn of the orange human robot. The cadence of the burst are higher and the velocity of the bullets too. The shoulder shoots a big bullets whit high cadence and aiming to you.|Train Level|
-|i|Boss second carriage: Turret-rooftop|There are 6 two canon turret and 2 machine guns. The two canon turret shoots a pair of bursts of two bullets each one. The machines gun shoot a burst aiming you whit a higher cadence of big bullets.|Train Level|
-|i|Boss third carriage: 6 single canons|Burst of two bullets for each one.|Train Level|
-|i|Boss final form: Locomotive robot|It appears from the train engine. It has 12 canons. Four in the chest and the other 8 in the fists, 4 for each one. The chest canons shoot big and small bullets in burst of 2. The fists attacks goes with a punch first and then shoots a burst with a circle pattern. Finally, when you destroy the robot its head turn to a machine gun and shots a burst in spiral form.|Train Level|
+|i|Green human robot|It shoots to you with two shoulder canons and with its two other canons in the arms.|City Level|
+|i|House canon|Shoots one small bullet.|City Level|
+|i|Rooftop four-canon turret|It shoots a burst of 2 small bullets aiming you.|City Level|
+|i|Rooftop two-canon turret|It shoots a burst of a small bullet aiming you.|City Level|
+|i|Red Helix|It aims you and shoots one small bullet.|City Level|
+|i|Small Helix turret|It shoots to you a small bullet|City Level|
+|i|Boss first carriage: TRUMP’s three humanoid robots|Blue attacks first, in its shoulders has two canons that shoots a burst in diagonal each one. In the arms has also canons which shoots small bullets.  Secondly, attacks the bronze robot.  The attack of the arms’ canons are the same as the blue robot. Only change the shoulder canons which shoot a burst of big bullets in circle pattern.  Finally is the turn of the orange human robot. The cadence of the burst are higher and the velocity of the bullets too. The shoulder shoots a big bullets whit high cadence and aiming to you.|City Level|
+|i|Boss second carriage: Turret-rooftop|There are 6 two canon turret and 2 machine guns. The two canon turret shoots a pair of bursts of two bullets each one. The machines gun shoot a burst aiming you whit a higher cadence of big bullets.|City Level|
+|i|Boss third carriage: 6 single canons|Burst of two bullets for each one.|City Level|
+|i|Boss final form: Locomotive robot|It appears from the train engine. It has 12 canons. Four in the chest and the other 8 in the fists, 4 for each one. The chest canons shoot big and small bullets in burst of 2. The fists attacks goes with a punch first and then shoots a burst with a circle pattern. Finally, when you destroy the robot its head turn to a machine gun and shots a burst in spiral form.|City Level|
 
 _SEA LEVEL_
 
