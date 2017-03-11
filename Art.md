@@ -10,3 +10,7 @@ On the one hand, he first four levels of the game are random so the art doesn’
 
 Overall all the levels have the same style and colour saturation but they differ from differ from each other in other details. On the next lines we’ll describe each level style in order to understand how their art impact de final game.
 
+### Castle level
+
+
+
