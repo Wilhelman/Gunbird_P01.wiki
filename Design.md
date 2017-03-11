@@ -30,7 +30,7 @@ At the moment you conclude the game and you play it again (without turning it ou
 |------|-------|------|------|
 |Imagen power-ups|Power-ups “P”|Increase the power attack until 3 times.|2000|
 |Imagen bombs|Bombs “B”|You receive one especial attack shot.|2000|
-|Imagen coins|Coin|The coins appears after breaking some objects in the levels.|200|
+|Imagen coins|Coin|The coins appear after breaking some objects in the levels.|200|
 
 ### **Enemies and Bosses**
 
