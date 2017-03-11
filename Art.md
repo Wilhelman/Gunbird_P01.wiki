@@ -38,3 +38,7 @@ This level also follows a futuristic naval style with mechanical ships and futur
 
 ### Mine level
 
+This level distinguish form the others by using a monochromatic palette of browns and oranges that really fits in the mood of the level. The mine is a complete industrial level with no natural environments and it’s a little darker than the others. 
+
+You start in a platform that leads to other ones and finally to the boss which is a giant robot that reminds of a machine used in the main. 
+
