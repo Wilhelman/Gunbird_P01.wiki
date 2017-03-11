@@ -16,7 +16,7 @@ This level uses some warm colours but grey and green predominate in all the leve
 
 The game follows a medieval theme so it has a lot of traditional elements such as a castle with its walls, soldiers, paths, and grass among other things. They game starts in a path that goes through the grass, trees and a river and leads you to the main area which is the castle. The boss also uses the same them as it is represented as a giant knight with a shield and a lance. 
 
-### Castle level
+### Forest level
 
 
 
