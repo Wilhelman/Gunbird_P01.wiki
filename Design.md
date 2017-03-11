@@ -91,7 +91,7 @@ At the moment you conclude the game and you play it again (without turning it ou
 
 
 |IMAGE|NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
-|------|-------|------||------|-------|-------|
+|------|-------|------|------|-------|-------|
 |Imagen|Tank|It has three spots from where it shoots. Two of them are a one hole canon and the other one has four canons that rotate. This enemy stays always in the same place without moving. The pattern of attack is as it follows: first the two one hole canons appear and start shooting you with one bullet each time; then the four hole canon appears and shoots you with two bullets each time coordinated with the others.|5000|52| 
 
 
