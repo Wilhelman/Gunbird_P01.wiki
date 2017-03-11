@@ -22,7 +22,7 @@ This game have a total of 8 levels, 5 of them are chosen randomly and you end up
 
 The difficulty of this game works in the following way. We got to play 4 of the 5 randomly levels, these increase the difficulty according to the order in which they appear. This means that the order is important and mark the difficulty of the random levels. At last we have 3 more levels, these don’t have a change. They are equal all the time.
 
-At the moment you conclude the game and you play it again (without turning it out), it increases the difficulty of the levels with the same conditions described above. The enemies will be harder to deal with and the shots will be faster and more uneasy to dodge.
+At the moment you conclude the game and you play it again (without turning it out), it increases the difficulty of the levels with the same conditions described above. The enemies will be harder to deal with and the shots will be faster and more uneasy to dodge. Besides, some enemies that just acted like collide objects in the first loop are no longer harmless.
 
 ### **Items**
 
@@ -33,6 +33,8 @@ At the moment you conclude the game and you play it again (without turning it ou
 |![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Items/coin.png?raw=true)|Coin|The coins appear after breaking some objects in the levels.|200|
 
 ### **Enemies and Bosses**
+
+The hitpoints and score points are based in Marion's basic shot so it may be some diferences with the other characters. More over, some bosses hit points might be missing due to the faact that they kill themselves after 40 seconds so it is not possible to kill them with the mbasic shot in this short period of time.
 
 _CASTLE LEVEL_
 
