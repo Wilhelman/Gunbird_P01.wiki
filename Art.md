@@ -35,3 +35,6 @@ The main colours are blue and grey with low saturation and similar tones. In thi
 
 This level also follows a futuristic naval style with mechanical ships and futuristic robots as the second form of the boss which is a giant robotic bird. 
 
+
+### Mine level
+
