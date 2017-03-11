@@ -8,3 +8,8 @@ The disposition of information _in-game_ is the following: In the upper left cor
 
 When all your lives are finished, the whole window darkens and a counter appears 9 and an invitation to continue playing. 
 If this counter is over we will return to the main sequence.
+
+
+At some levels there are conversation sequences where the display shows the caller above the horizontal axis and the message below. This sequence is very similar to the one we can see when we complete a level and we get a fragment of the crystal.
+
+Finally, when we 
