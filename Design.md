@@ -123,6 +123,7 @@ _MAYA'S FINAL LEVEL_
 |i|Spike Ball|mimimi|Maya's final stage|5000|255|
 |i|Pillar|mimimi|Maya's final stage|0|170|
 |i|Birds|mimimi|Maya's final stage|2000|20|
+|i|Alter|mimimi|Maya's final stage|32000|350|
 
 
 ***
