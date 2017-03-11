@@ -92,7 +92,8 @@ At the moment you conclude the game and you play it again (without turning it ou
 
 |IMAGE|NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
 |------|-------|------|------|-------|-------|
-|Imagen|Tank|It has three spots from where it shoots. Two of them are a one hole canon and the other one has four canons that rotate. This enemy stays always in the same place without moving. The pattern of attack is as it follows: first the two one hole canons appear and start shooting you with one bullet each time; then the four hole canon appears and shoots you with two bullets each time coordinated with the others.|Mine|5000|52| 
+|Imagen|Tank|It has three spots from where it shoots. Two of them are a one hole canon and the other one has four canons that rotate. This enemy stays always in the same place without moving. The pattern of attack is as it follows: first the two one hole canons appear and start shooting you with one bullet each time; then the four hole canon appears and shoots you with two bullets each time coordinated with the others.|Mine|5000|52|
+|Imatge|Green hovercraft robot|Appears from down and starts going up and begin its attack. It shoots you first with four bullets that go straight in two groups of two (easy to avoid if you stay in de middle). Then it shoots again with a two groups of five bullets that form a semicircle and increases its radius as it gets closer to you (again, easy to dodge if you stay in de middle). This pattern repeats itself until either you kill the tank or pass it. |Mine|200|UKN|
 
 
 
