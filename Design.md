@@ -57,11 +57,11 @@ _FOREST LEVEL_
 
 |IMAGE|NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
 |------|------|------|------|------|------|
-|i|Metallic fly|This enemy acts like a collide object.|Forest Level|
-|i|Fix red turret|It’s a not-moving turret. It has a multiple canon and it shoots small bullets.|Forest Level|
-|i|Flying robotic ship|It has two lateral canons which shoots small bullets in circle form.|Forest Level|
-|i|Mini red turret|Shoots you a small bullet.|Forest Level|
-|i|Orange TRUMP’s robot|It has 4 canons, two multiple canons in its (?) arms and two more in its shoulders. The arms canons shoot forward three small bullets and the two others shoot three big bullets in diagonal.|Forest Level|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Forest/Metallic%20fly.png)|Metallic fly|This enemy acts like a collide object.|Forest Level|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Forest/Fix%20red%20turret.png)|Fix red turret|It’s a not-moving turret. It has a multiple canon and it shoots small bullets.|Forest Level|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Forest/Flying%20robotic%20ship.png)|Flying robotic ship|It has two lateral canons which shoots small bullets in circle form.|Forest Level|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Forest/Mini%20red%20turret.png)|Mini red turret|Shoots you a small bullet.|Forest Level|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Forest/Orange%20TRUMP%E2%80%99s%20robot.png)|Orange TRUMP’s robot|It has 4 canons, two multiple canons in its (?) arms and two more in its shoulders. The arms canons shoot forward three small bullets and the two others shoot three big bullets in diagonal.|Forest Level|
 |i|Helix turret|It has one canon and shots to you 1 bullet.|Forest Level|
 |i|Boss Mechanic Tank (Form 1)|It has 3 fire points. The main canon is in the centre of the tank. It shoots burst in fan form. The two other canons are in the each side. It has 5 canons and shoot aiming you.|Forest Level|
 |i|Boss Mechanic Flying tank (like a drone) (Form 2)|It starts to fly with for helix. Now it has 7 fire points situated in the centre. All of them shoots aiming you. The lateral canons shoots small bullets and the main canon, (cal posar shoots de nou?) big bullets in a fun pattern. When you damage it enough appears 4 more canon in the helix points. They shoot in a cross pattern.|Forest Level|
