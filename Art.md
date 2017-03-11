@@ -44,3 +44,16 @@ This level distinguish form the others by using a monochromatic palette of brown
 
 You start in a platform that leads to other ones and finally to the boss which is a giant robot that reminds of a machine used in the main. 
 
+### Final levels
+
+In these three levels you start in some kind of temple with ruins and the enemies and background have a Maya kind of style. 
+
+### Ruin 1 & 2 levels
+
+It has a monochromatic palette and main colour is grey with a green and brown tone. It’s all low saturated and no colour stands out. There’s not much contrast between enemy and background. 
+
+### Ruin 3 level
+
+This level has two main parts, in part one all is low saturated and has some tones in brown and a red is quite predominant. In the second one, the colours are monochromatic with a blue tone that tends to go darker. This makes a lot of contrast with the enemy and the player understands that this is the final stage. 
+
+
