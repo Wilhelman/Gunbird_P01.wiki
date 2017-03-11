@@ -34,7 +34,10 @@ At the moment you conclude the game and you play it again (without turning it ou
 
 ### **Enemies and Bosses**
 
-The hitpoints and score points are based in Marion's basic shot so it may be some diferences with the other characters. More over, some bosses hit points might be missing due to the faact that they kill themselves after 40 seconds so it is not possible to kill them with the mbasic shot in this short period of time.
+The hitpoints and score points are based in Marion's basic shot so it may be some differences with the other characters. Moreover, some bosses' hit points might be missing due to the fact that they kill themselves after 40 seconds so it is not possible to kill them with the basic shot in this short period of time.
+
+A lot of enemies appear in more than one level. To avoid repetition in each table we've included the stages where this enemies can be seen.
+
 
 _CASTLE LEVEL_
 
