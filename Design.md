@@ -113,6 +113,11 @@ _MAYA'S FINAL LEVEL_
 |------|------|------|------|------|------|
 |![mayasBall](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Final%20Maya%20Level/mayaball.png?raw=true)|Maya Ball|This is an easy enemy to deal with. It only have two stances, preparing an attack and shoting it. Is an aerial enemy so he stun and remove one _power-up_ if he collide with your character. He will shoot three balls of energy in a cone.|Maya's second & Maya's final stage|500|4|
 |![sarcophagus](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Final%20Maya%20Level/sarcophagus.png?raw=true)|Sarcophagus|This is an struct that is designed to be destroyed and bring to the player some supplies like _power-ups_ and _bombs_.|Maya's final stage|2000|16|
+|![trump01](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Final%20Maya%20Level/trumpRobot01.png?raw=true)|Sarcophagus|This is an struct that is designed to be destroyed and bring to the player some supplies like _power-ups_ and _bombs_.|Maya's final stage|2000|16|
+|![trump02](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Final%20Maya%20Level/trumpRobot02.png?raw=true)|Sarcophagus|This is an struct that is designed to be destroyed and bring to the player some supplies like _power-ups_ and _bombs_.|Maya's final stage|2000|16|
+|![trump03](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Final%20Maya%20Level/trumpRobot03.png?raw=true)|Sarcophagus|This is an struct that is designed to be destroyed and bring to the player some supplies like _power-ups_ and _bombs_.|Maya's final stage|2000|16|
+|![trump04](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Final%20Maya%20Level/trumpRobot04.png?raw=true)|Sarcophagus|This is an struct that is designed to be destroyed and bring to the player some supplies like _power-ups_ and _bombs_.|Maya's final stage|2000|16|
+|![trump05](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Final%20Maya%20Level/trumpRobot05.png?raw=true)|Sarcophagus|This is an struct that is designed to be destroyed and bring to the player some supplies like _power-ups_ and _bombs_.|Maya's final stage|2000|16|
 
 
 ***
