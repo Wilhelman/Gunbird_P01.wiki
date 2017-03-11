@@ -44,6 +44,10 @@ This level distinguish form the others by using a monochromatic palette of brown
 
 You start in a platform that leads to other ones and finally to the boss which is a giant robot that reminds of a machine used in the main. 
 
+![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Art/mine_machine.PNG?raw=true)
+
+![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Art/mine_workers.PNG?raw=true)
+
 ### Final levels
 
 In these three levels you start in some kind of temple with ruins and the enemies and background have a Maya kind of style. 
