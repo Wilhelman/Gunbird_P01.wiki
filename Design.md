@@ -38,6 +38,8 @@ At the moment you conclude the game and you play it again (without turning it ou
 
 ### **Enemies and Bosses**
 
+CASTLE LEVEL
+
 |IMAGE|NAME|DESCRIPTION|STAGES|
 |------|------|------|------|
 | ![](http://oi67.tinypic.com/vno00o.jpg) |   Metallic hot air balloon|This enemy doesn’t attack you with bullets (only castle level). Instead it tries to collide with you so you lose a _power-up_ or a bomb.| Castle level |
@@ -50,6 +52,8 @@ At the moment you conclude the game and you play it again (without turning it ou
 |i|Boss mechanical turret (form 1)|It shoots in three different ways. 1. A grey ring shoots a lot of small bullets that follow you. 2. The two central canon fire two big bullets each time. 3. Two lateral canons shoot big bullets in diagonal.|Castle level|
 |i|Boss Giant Knight (form 2)|This final boss has a circular movement. It shoots bullets in a fan pattern from his head, shield and lance.|Castle level|
 
+FOREST LEVEL
+
 |IMAGE|NAME|DESCRIPTION|STAGES|
 |------|------|------|------|
 |i|Metallic fly|This enemy acts like a collide object.|Forest Level|
@@ -60,6 +64,8 @@ At the moment you conclude the game and you play it again (without turning it ou
 |i|Helix turret|It has one canon and shots to you 1 bullet.|Forest Level|
 |i|Boss Mechanic Tank (Form 1)|It has 3 fire points. The main canon is in the centre of the tank. It shoots burst in fan form. The two other canons are in the each side. It has 5 canons and shoot aiming you.|Forest Level|
 |i|Boss Mechanic Flying tank (like a drone) (Form 2)|It starts to fly with for helix. Now it has 7 fire points situated in the centre. All of them shoots aiming you. The lateral canons shoots small bullets and the main canon, (cal posar shoots de nou?) big bullets in a fun pattern. When you damage it enough appears 4 more canon in the helix points. They shoot in a cross pattern.|Forest Level|
+
+TRAIN LEVEL
 
 |IMAGE|NAME|DESCRIPTION|STAGES|
 |------|------|------|------|
@@ -75,6 +81,8 @@ At the moment you conclude the game and you play it again (without turning it ou
 |i|Boss third carriage: 6 single canons|Burst of two bullets for each one.|Train Level|
 |i|Boss final form: Locomotive robot|It appears from the train engine. It has 12 canons. Four in the chest and the other 8 in the fists, 4 for each one. The chest canons shoot big and small bullets in burst of 2. The fists attacks goes with a punch first and then shoots a burst with a circle pattern. Finally, when you destroy the robot its head turn to a machine gun and shots a burst in spiral form.|Train Level|
 
+SEA LEVEL
+
 |IMAGE|NAME|DESCRIPTION|STAGES|
 |------|------|------|------|
 |i|Sea Level|Now this enemy attacks you. It shoots with its 4 canons in burst of two.|Sea Level|
@@ -88,7 +96,7 @@ At the moment you conclude the game and you play it again (without turning it ou
 |i|Boss third part|A structure that has three fire points, the main canon in the centre and two more in the laterals. The main shoots bursts of four big bullets and the other two shoot big bullets too but in bursts of 2.|Sea Level|
 |i|Boss final form: Robotic raven|It has five canons in each wing that shoot bursts of 2 small bullets. It does it with a big cadence and very fast. When you destroy these 10 canons you have to beat 5 more. One in the centre of the robotic bird and the other for in the wings top.|Sea Level|
 
-
+MINE LEVEL
 
 |IMAGE|NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
 |------|-------|------|------|-------|-------|
