@@ -18,6 +18,9 @@ The game follows a medieval theme so it has a lot of traditional elements such a
 
 ### Forest level
 
+The main colours here are green and brown and there’s a lot of contrast between the background and the enemies.  
+This is one of the levels that combine a natural environment along with industrial elements that appear under the trees as you move forward through the level. There’s also a lot of contrast between the boss and the forest as the boss is a giant red robot that has nothing to do with the forest.
+
 
 
 
