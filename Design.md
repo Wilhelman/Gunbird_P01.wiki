@@ -71,7 +71,7 @@ _CITY LEVEL_
 |IMAGE|NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
 |------|------|------|------|------|------|
 |![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Castle/air%20ballon%201.png?raw=true)|Metallic hot air balloon|Now this enemy attacks you. It shoots with its 4 canons in burst of two.|Train Level|
-|i|Green human robot|It shoots to you with two shoulder canons and with its two other canons in the arms.|City Level|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Train/Green%20human%20robot.png)|Green human robot|It shoots to you with two shoulder canons and with its two other canons in the arms.|City Level|
 |i|House canon|Shoots one small bullet.|City Level|
 |i|Rooftop four-canon turret|It shoots a burst of 2 small bullets aiming you.|City Level|
 |i|Rooftop two-canon turret|It shoots a burst of a small bullet aiming you.|City Level|
