@@ -48,7 +48,7 @@ _CASTLE LEVEL_
 |i|2 canon ground turret|It’s a not-moving turret with 2 canons located in the castle walls. It follows your movement but doesn’t do anything (castle level)|Castle level|
 |i|1 canon ground cylindrical turret.|It’s a not-moving turret with 1 canon. It follows your movement but doesn’t do anything (castle level)|Castle level|
 |i|Zeppelin shaped bomb|It flies in a set of 4 to you in two possible patterns. The first goes from left to right in a diagonal queue. In the second pattern the whole set appears on the right in the same point and then they separate and form an horizontal line that moves to you. This enemy acts like a collide object.|Castle level|5|200|
-|i|Green human robot|It shoots to you with two shoulder canons.|Castle level|240|4000|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Castle/Green%20human%20robot.png)|Green human robot|It shoots to you with two shoulder canons.|Castle level|240|4000|
 |i|Bronze human robot|It has two different attacks. The first one is far more frequent and it consist of little bullets coming from the robot arms. The second one Is less frequent and comes from turrets on the robot shoulders. This shot is more powerful and has a circle shaped pattern that increases its radius.|Castle level|240|4000|
 |i|Boss mechanical turret (form 1)|It shoots in three different ways. 1. A grey ring shoots a lot of small bullets that follow you. 2. The two central canon fire two big bullets each time. 3. Two lateral canons shoot big bullets in diagonal.|Castle level|UKN|400|
 |i|Boss Giant Knight (form 2)|This final boss has a circular movement. It shoots bullets in a fan pattern from his head, shield and lance.|Castle level|UKN|33000|
