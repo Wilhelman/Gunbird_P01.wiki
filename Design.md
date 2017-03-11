@@ -30,18 +30,18 @@ At the moment you conclude the game and you play it again (without turning it ou
 
 ### **Items**
 
-|Image|Name|description|
-|------|-------|------|
-|Imagen power-ups|Power-ups “P”|Increase the power attack until 3 times. Give 2000 points.|
+|IMAGE|NAME|DESCRIPTION|SCORE POINTS|
+|------|-------|------|------|
+|Imagen power-ups|Power-ups “P”|Increase the power attack until 3 times.|2000|
 |Imagen bombs|Bombs “B”|You receive one especial attack shot.|
-|Imagen coins|Coin|The coins appears after breaking some objects in the levels. Give 200 points.|
+|Imagen coins|Coin|The coins appears after breaking some objects in the levels.|200|
 
 ### **Enemies and Bosses**
 
 _CASTLE LEVEL_
 
-|IMAGE|NAME|DESCRIPTION|STAGES|
-|------|------|------|------|
+|IMAGE|NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
+|------|------|------|------|------|------|
 | ![](http://oi67.tinypic.com/vno00o.jpg) |   Metallic hot air balloon|This enemy doesn’t attack you with bullets (only castle level). Instead it tries to collide with you so you lose a _power-up_ or a bomb.| Castle level |
 |i|4 canon ground turret|It’s a not-moving turret with 4 canons that rotate while shooting bullets in a flower based pattern.|Castle level|
 |i|2 canon ground turret|It’s a not-moving turret with 2 canons located in the castle walls. It follows your movement but doesn’t do anything (castle level)|Castle level|
@@ -54,8 +54,8 @@ _CASTLE LEVEL_
 
 _FOREST LEVEL_
 
-|IMAGE|NAME|DESCRIPTION|STAGES|
-|------|------|------|------|
+|IMAGE|NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
+|------|------|------|------|------|------|
 |i|Metallic fly|This enemy acts like a collide object.|Forest Level|
 |i|Fix red turret|It’s a not-moving turret. It has a multiple canon and it shoots small bullets.|Forest Level|
 |i|Flying robotic ship|It has two lateral canons which shoots small bullets in circle form.|Forest Level|
@@ -67,8 +67,8 @@ _FOREST LEVEL_
 
 _TRAIN LEVEL_
 
-|IMAGE|NAME|DESCRIPTION|STAGES|
-|------|------|------|------|
+|IMAGE|NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
+|------|------|------|------|------|------|
 |i|Metallic hot air balloon|Now this enemy attacks you. It shoots with its 4 canons in burst of two.|Train Level|
 |i|Green human robot|It shoots to you with two shoulder canons and with its two other canons in the arms.|Train Level|
 |i|House canon|Shoots one small bullet.|Train Level|
@@ -83,8 +83,8 @@ _TRAIN LEVEL_
 
 _SEA LEVEL_
 
-|IMAGE|NAME|DESCRIPTION|STAGES|
-|------|------|------|------|
+|IMAGE|NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
+|------|------|------|------|------|------|
 |i|Sea Level|Now this enemy attacks you. It shoots with its 4 canons in burst of two.|Sea Level|
 |i|Zeppelin shaped bomb|This enemy acts like a collide object|Sea Level|
 |i|Canon cylindrical turret|It follows your movement and shoots one bullet to you.|Sea Level|
