@@ -19,6 +19,6 @@ At some levels there are conversation sequences where the display shows the call
 
 ![trumpsecuence](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/UI/trump_secuence.png?raw=true)    ![fragmentMirror](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/UI/mirror_secuence.png?raw=true)
 
-Finally, when we 
+Finally, when the lives are over and we have entered to the top of the score, a screen will appear with the points table and will allow us to put some acronyms that identify us.
 
 ![score](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/UI/score.png?raw=true)
