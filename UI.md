@@ -10,7 +10,7 @@ The disposition of information _in-game_ is the following: In the upper left cor
 
 ![playerPlaying](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/UI/playerPlaying.png?raw=true)
 
-When all your lives are finished, the whole window darkens and a counter appears 9 and an invitation to continue playing. 
+When all your lives are finished, the whole window darkens and a counter of 9 seconds appears with an invitation to continue playing. 
 If this counter is over we will return to the main sequence.
 
 ![continue](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/UI/continue.png?raw=true)
