@@ -142,9 +142,7 @@ _MAYA LEVEL 1_
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 |  | Trump robots | They all three come together and they start to shot in the following order: first the red one, then the blue one and finally the bronze one. All of them have same circular pattern repeated twice. First they shot a burst of two row bullets in a semi-circular shape and after that they do the same but with a full circular pattern this time. All bullets come from the two main canons that open up on the front of the robots. Finally they join together and try to attack you with two red missiles but the final boss appears and they disappear. |  |  |  |
-|  | Giant Maya Head | He starts shooting at you with eight bullets coming four from each eye. Then he shoots four semi-circular shaped bursts of bullets from his mouth. 
-Then tow little clone heads appear on both sides. They have the same patterns as the big head but with fewer bullets.
-Next, the big head turns into a stronger one with spikes around his neck which shot three bullets each time. Then he shots six bullets, three from each eye, while throwing cubes to you. 
+|  | Giant Maya Head | He starts shooting at you with eight bullets coming four from each eye. Then he shoots four semi-circular shaped bursts of bullets from his mouth. Then tow little clone heads appear on both sides. They have the same patterns as the big head but with fewer bullets. Next, the big head turns into a stronger one with spikes around his neck which shot three bullets each time. Then he shots six bullets, three from each eye, while throwing cubes to you. 
 This patterns continues until you either kill him or 40 seconds pass.
  |  |  |  |
 
