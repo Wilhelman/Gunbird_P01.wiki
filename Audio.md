@@ -9,8 +9,10 @@ You can find the music/sound/effects .ogg files below:
 
 ## List
 
-Music:
+Here, there's the list of all the audio classified by music, voices and sound FX:
 
-Voices:
+_Music_:
 
-Sound FX: 
+_Voices_:
+
+_Sound FX_: 
