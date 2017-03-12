@@ -1,6 +1,6 @@
 ## **Index**
 
-* Narrative structure
+* [Narrative structure](https://github.com/Wilhelman/Gunbird_P01/wiki/Design#narrative-structure)
 * Characters
 * Analysis of each level
     * Items
