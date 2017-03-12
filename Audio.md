@@ -1,4 +1,4 @@
-To get get the a lot of the audio presented here we've used a program called Bridge M1. This program has allowed us to rip out almost all the music and voices from the Mame Emulator in wav format. The rest of missing audio such as FX sounds and a couple of songs have been provided by the Coded Dreams team who has helped us in this process. You can check out their Github page of the game audio [here](https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio). 
+To get get the a lot of the audio presented here we've used a program called Bridge M1. This program has allowed us to rip out almost all the music and voices from the Mame Emulator in wav format. Some of the missing audio has been possible to collect thanks to the collaboration with the Coded Dreams team. You can check out their Github page of the game audio [here](https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio). 
 
 You can find the music/voices/effects .wav files below:
 
