@@ -68,3 +68,22 @@ _Voices_:
 * TETSU (Charged Attack) “Midareuchi dei!”
 
 _Sound FX_: 
+
+* Character Selection
+* Collect Coin
+* Collect bomb
+* Enemy Receives Shoot
+* Collide with Objects
+* Small Explosion
+* Medium Explosion
+* Big Explosion
+* ASH (Shoots Level 1 _ 2)
+* ASH (Shoots Level 3 _ 4)
+* MARION (Shoots Level 1 _ 2)
+* MARION (Shoots Level 3 _ 4)
+* VALNUS (Shoots Level 1 _ 2)
+* VALNUS (Shoots Level 3 _ 4)
+* YUAN-NANG (Shoots Level 1 _ 2)
+* YUAN-NANG (Shoots Level 3 _ 4)
+* TETSU (Shoots Level 1 _ 2)
+* TETSU (Shoots Level 3 _ 4)
