@@ -1,3 +1,5 @@
+To get get the a lot of the audio presented here of the game we've used a program called Bridge M1. This program has allowed us to rip out almost all the music and voices from the Mame Emulator in wav format.
+
 You can find the music/voices/effects .wav files below:
 
 [WAV files](https://github.com/Wilhelman/Gunbird_P01/tree/master/Audio/WAV%20Audio)
