@@ -61,13 +61,10 @@ _Voices_:
 * VALNUS (Is Hit) “Waa”
 * YUAN-NANG (Is Hit) “Aaa”
 * TETSU (Is Hit) “Waaa”
-*
-*
-*
-*
-*
-
-
-
+* ASH (Charged Attack) “Hassha”
+* MARION (Charged Attack) “Ittekooi”
+* VALNUS (Charged Attack) “Roketto paanchi”
+* YUAN-NANG (Charged Attack) “Yaa”
+* TETSU (Charged Attack) “Midareuchi dei!”
 
 _Sound FX_: 
