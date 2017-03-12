@@ -35,4 +35,23 @@ _Music_:
 
 _Voices_:
 
+* Coin (Credit Inserted)
+* ASH (Selected - Restart) “Let’s Go!“
+* MARION (Selected - Restart) “Marion hasshin!”
+* VALNUS (Selected - Restart) “Valnus hasshin!”
+* YUAN-NANG (Selected - Restart) “Omatuse arune!”
+* TETSU (Selected - Restart) “Jijii kenzan!”
+* ASH (Special Attack - Bomb) Bomber”
+* MARION (Special Attack - Bomb) “Wind shaver”
+* VALNUS (Special Attack - Bomb) “Valnus baster”
+* YUAN-NANG (Special Attack - Bomb) “Bunshiin”
+*
+*
+*
+*
+*
+*
+*
+
+
 _Sound FX_: 
