@@ -88,9 +88,9 @@ _FOREST LEVEL_
 |![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Forest/Flying%20robotic%20ship.png)|Flying robotic TRUMP'S ship|It has two lateral canons which shoots small bullets in circle form.|Forest Level|92|5000|
 |![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Forest/Mini%20red%20turret.png)|Mini red turret|Shoots you a small bullet.|Forest Level|5|200|
 |![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Forest/Orange%20TRUMP%E2%80%99s%20robot.png)|Orange TRUMP’s robot|It has 4 canons, two multiple canons in its (?) arms and two more in its shoulders. The arms canons shoot forward three small bullets and the two others shoot three big bullets in diagonal.|Forest Level|92|6000|
-|i|Helix turret|It has one canon and shots to you 1 bullet.|Forest Level|1|500|
-|i|Boss Mechanic Tank (Form 1)|It has 3 fire points. The main canon is in the centre of the tank. It shoots burst in fan form. The two other canons are in the each side. It has 5 canons and shoot aiming you.|Forest Level|120|4500|
-|i|Boss Mechanic Flying tank (Form 2)|It starts to fly with for helix. Now it has 7 fire points situated in the centre. All of them shoots aiming you. The lateral canons shoots small bullets and the main canon, shoots big bullets in a fun pattern. When you damage it enough appears 4 more canon in the helix points. They shoot in a cross pattern.|Forest Level|245|16000|
+|<img src="https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Forest/helix%20turret.png?raw=true" width="1000">|Helix turret|It has one canon and shots to you 1 bullet.|Forest Level|1|500|
+|<img src="https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Forest/groundBoss.png?raw=true" width="1000">|Boss Mechanic Tank (Form 1)|It has 3 fire points. The main canon is in the centre of the tank. It shoots burst in fan form. The two other canons are in the each side. It has 5 canons and shoot aiming you.|Forest Level|120|4500|
+|<img src="https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Forest/flyingBoss.png?raw=true" width="1000">|Boss Mechanic Flying tank (Form 2)|It starts to fly with for helix. Now it has 7 fire points situated in the centre. All of them shoots aiming you. The lateral canons shoots small bullets and the main canon, shoots big bullets in a fun pattern. When you damage it enough appears 4 more canon in the helix points. They shoot in a cross pattern.|Forest Level|245|16000|
 
 _CITY LEVEL_
 
@@ -99,7 +99,7 @@ _CITY LEVEL_
 |![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Castle/air%20ballon%201.png?raw=true)|Metallic hot air balloon|Now this enemy attacks you. It shoots with its 4 canons in burst of two.|City Level|25|500|
 |![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Train/Green%20human%20robot.png)|Green human robot|It shoots to you with two shoulder canons and with its two other canons in the arms.|City Level|88|4000|
 |![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Train/House%20canon.png)|House canon|Shoots one small bullet.|City Level|5|200|
-|i|Zeppelin shaped bomb|This enemy acts like a collide object.|Castle level|5|200|
+|<img src="https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Castle/red_misile.png?raw=true" width="500">|Zeppelin shaped bomb|This enemy acts like a collide object.|Castle level|5|200|
 |![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Train/Rooftop%20four-canon%20turret.png)|Rooftop four-canon turret|It shoots a burst of 2 small bullets aiming you.|City Level|10|200|
 |![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Train/Rooftop%20two-canon%20turret.png)|Rooftop two-canon turret|It shoots a burst of a small bullet aiming you.|City Level|8|700|
 |![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Train/Red%20Helix.png)|Flying red turrets|It aims you and shoots one small bullet.|City Level|1|500|
