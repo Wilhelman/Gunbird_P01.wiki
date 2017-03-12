@@ -70,9 +70,9 @@ _CASTLE LEVEL_
 |IMAGE|NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
 |------|------|------|------|------|------|
 |<img src="https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Castle/air%20ballon%201.png?raw=true" width="2000">|   Metallic hot air balloon|This enemy attacks you. It shoots with its 4 canons in burst of two.| Castle level City level|25|500|
-|i|4 canon ground turret.|It’s a not-moving turret with 4 canons that rotate while shooting bullets in a flower based pattern.|Castle level|
-|i|2 canon ground turret|It’s a not-moving turret with 2 canons located in the castle walls. It follows your movement but doesn’t do anything (castle level)|Castle level|
-|i|1 canon ground cylindrical turret|It follows your movement and shoots one bullet to you.|Castle level City Level Maya Level 1|
+|i|Four canon ground turret|It’s a not-moving turret with 4 canons that rotate while shooting bullets in a flower based pattern.|Castle level|24|600|
+|i|Two canon ground turret|It’s a not-moving turret with 2 canons located in the castle walls. It follows your movement but doesn’t do anything (castle level)|Castle level|20|4000|
+|i|Canon ground cylindrical turret|It follows your movement and shoots one bullet to you.|Castle level City Level Maya Level 1|2|500|
 |i|Zeppelin shaped bomb|This enemy acts like a collide object.|Castle level City Level Sea Level Maya Level 1|5|200|
 |![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Castle/Green%20human%20robot.png)|Green human robot|It shoots to you with two shoulder canons and with its two other canons in the arms.|Castle level City Level Maya Level 1|240|4000|
 |i|Bronze TRUMP's robot|It has two different attacks. The first one is far more frequent and it consist of little bullets coming from the robot arms. The second one Is less frequent and comes from turrets on the robot shoulders. This shot is more powerful and has a circle shaped pattern that increases its radius.|Castle level|240|4000|
@@ -83,47 +83,47 @@ _FOREST LEVEL_
 
 |IMAGE|NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
 |------|------|------|------|------|------|
-|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Forest/Metallic%20fly.png)|Metallic fly|This enemy acts like a collide object.|Forest Level|
-|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Forest/Fix%20red%20turret.png)|Fix red turret|It’s a not-moving turret. It has a multiple canon and it shoots small bullets.|Forest Level|
-|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Forest/Flying%20robotic%20ship.png)|Flying robotic TRUMP'S ship|It has two lateral canons which shoots small bullets in circle form.|Forest Level|
-|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Forest/Mini%20red%20turret.png)|Mini red turret|Shoots you a small bullet.|Forest Level|
-|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Forest/Orange%20TRUMP%E2%80%99s%20robot.png)|Orange TRUMP’s robot|It has 4 canons, two multiple canons in its (?) arms and two more in its shoulders. The arms canons shoot forward three small bullets and the two others shoot three big bullets in diagonal.|Forest Level|
-|i|Helix turret|It has one canon and shots to you 1 bullet.|Forest Level|
-|i|Boss Mechanic Tank (Form 1)|It has 3 fire points. The main canon is in the centre of the tank. It shoots burst in fan form. The two other canons are in the each side. It has 5 canons and shoot aiming you.|Forest Level|
-|i|Boss Mechanic Flying tank (like a drone) (Form 2)|It starts to fly with for helix. Now it has 7 fire points situated in the centre. All of them shoots aiming you. The lateral canons shoots small bullets and the main canon, (cal posar shoots de nou?) big bullets in a fun pattern. When you damage it enough appears 4 more canon in the helix points. They shoot in a cross pattern.|Forest Level|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Forest/Metallic%20fly.png)|Metallic fly|This enemy acts like a collide object.|Forest Level|4|200|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Forest/Fix%20red%20turret.png)|Fix red turret|It’s a not-moving turret. It has a multiple canon and it shoots small bullets.|Forest Level|16|400|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Forest/Flying%20robotic%20ship.png)|Flying robotic TRUMP'S ship|It has two lateral canons which shoots small bullets in circle form.|Forest Level|92|5000|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Forest/Mini%20red%20turret.png)|Mini red turret|Shoots you a small bullet.|Forest Level|5|200|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Forest/Orange%20TRUMP%E2%80%99s%20robot.png)|Orange TRUMP’s robot|It has 4 canons, two multiple canons in its (?) arms and two more in its shoulders. The arms canons shoot forward three small bullets and the two others shoot three big bullets in diagonal.|Forest Level|92|6000|
+|i|Helix turret|It has one canon and shots to you 1 bullet.|Forest Level|1|500|
+|i|Boss Mechanic Tank (Form 1)|It has 3 fire points. The main canon is in the centre of the tank. It shoots burst in fan form. The two other canons are in the each side. It has 5 canons and shoot aiming you.|Forest Level|120|4500|
+|i|Boss Mechanic Flying tank (Form 2)|It starts to fly with for helix. Now it has 7 fire points situated in the centre. All of them shoots aiming you. The lateral canons shoots small bullets and the main canon, shoots big bullets in a fun pattern. When you damage it enough appears 4 more canon in the helix points. They shoot in a cross pattern.|Forest Level|245|16000|
 
 _CITY LEVEL_
 
 |IMAGE|NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
 |------|------|------|------|------|------|
-|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Castle/air%20ballon%201.png?raw=true)|Metallic hot air balloon|Now this enemy attacks you. It shoots with its 4 canons in burst of two.|City Level|
-|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Train/Green%20human%20robot.png)|Green human robot|It shoots to you with two shoulder canons and with its two other canons in the arms.|City Level|
-|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Train/House%20canon.png)|House canon|Shoots one small bullet.|City Level|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Castle/air%20ballon%201.png?raw=true)|Metallic hot air balloon|Now this enemy attacks you. It shoots with its 4 canons in burst of two.|City Level|25|500|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Train/Green%20human%20robot.png)|Green human robot|It shoots to you with two shoulder canons and with its two other canons in the arms.|City Level|88|4000|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Train/House%20canon.png)|House canon|Shoots one small bullet.|City Level|5|200|
 |i|Zeppelin shaped bomb|This enemy acts like a collide object.|Castle level|5|200|
-|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Train/Rooftop%20four-canon%20turret.png)|Rooftop four-canon turret|It shoots a burst of 2 small bullets aiming you.|City Level|
-|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Train/Rooftop%20two-canon%20turret.png)|Rooftop two-canon turret|It shoots a burst of a small bullet aiming you.|City Level|
-|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Train/Red%20Helix.png)|Flying red turrets|It aims you and shoots one small bullet.|City Level|
-|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Train/Small%20Helix%20turret.png)|Small Helix turret|It shoots to you a small bullet|City Level|
-|i|Boss first carriage: TRUMP’s three humanoid robots|Blue attacks first, in its shoulders has two canons that shoots a burst in diagonal each one. In the arms has also canons which shoots small bullets.  Secondly, attacks the bronze robot.  The attack of the arms’ canons are the same as the blue robot. Only change the shoulder canons which shoot a burst of big bullets in circle pattern.  Finally is the turn of the orange human robot. The cadence of the burst are higher and the velocity of the bullets too. The shoulder shoots a big bullets whit high cadence and aiming to you.|City Level|
-|i|Boss second carriage: Turret-rooftop|There are 6 two canon turret and 2 machine guns. The two canon turret shoots a pair of bursts of two bullets each one. The machines gun shoot a burst aiming you whit a higher cadence of big bullets.|City Level|
-|i|Boss third carriage: 6 single canons|Burst of two bullets for each one.|City Level|
-|i|Boss final form: Locomotive robot|It appears from the train engine. It has 12 canons. Four in the chest and the other 8 in the fists, 4 for each one. The chest canons shoot big and small bullets in burst of 2. The fists attacks goes with a punch first and then shoots a burst with a circle pattern. Finally, when you destroy the robot its head turn to a machine gun and shots a burst in spiral form.|City Level|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Train/Rooftop%20four-canon%20turret.png)|Rooftop four-canon turret|It shoots a burst of 2 small bullets aiming you.|City Level|10|200|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Train/Rooftop%20two-canon%20turret.png)|Rooftop two-canon turret|It shoots a burst of a small bullet aiming you.|City Level|8|700|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Train/Red%20Helix.png)|Flying red turrets|It aims you and shoots one small bullet.|City Level|1|500|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Train/Small%20Helix%20turret.png)|Small Helix turret|It shoots to you a small bullet|City Level|1|200|
+|i|Boss first carriage: TRUMP’s three humanoid robots|Blue attacks first, in its shoulders has two canons that shoots a burst in diagonal each one. In the arms has also canons which shoots small bullets.  Secondly, attacks the bronze robot.  The attack of the arms’ canons are the same as the blue robot. Only change the shoulder canons which shoot a burst of big bullets in circle pattern.  Finally is the turn of the orange human robot. The cadence of the burst are higher and the velocity of the bullets too. The shoulder shoots a big bullets whit high cadence and aiming to you.|City Level|348|18000|
+|i|Boss second carriage: Turret-rooftop|There are 6 two canon turret and 2 machine guns. The two canon turret shoots a pair of bursts of two bullets each one. The machines gun shoot a burst aiming you whit a higher cadence of big bullets.|City Level|72|4600|
+|i|Boss third carriage: 6 single canons|Burst of two bullets for each one.|City Level|150|1000|
+|i|Boss final form: Locomotive robot|It appears from the train engine. It has 12 canons. Four in the chest and the other 8 in the fists, 4 for each one. The chest canons shoot big and small bullets in burst of 2. The fists attacks goes with a punch first and then shoots a burst with a circle pattern. Finally, when you destroy the robot its head turn to a machine gun and shots a burst in spiral form.|City Level|300|10000|
 
 _SEA LEVEL_
 
 |IMAGE|NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
 |------|------|------|------|------|------|
-|i|Sea Level|Now this enemy attacks you. It shoots with its 4 canons in burst of two.|Sea Level|
-|i|Zeppelin shaped bomb|This enemy acts like a collide object|Sea Level|
-|i|Canon cylindrical turret|It follows your movement and shoots one bullet to you.|Sea Level|
-|i|Sea turret|It has two canons, they shoot small bullets but a high cadence and they move fast following a circle pattern.|Sea Level|
-|i|Zeppelin shaped bomb|This enemy acts like a collide object.|Castle level|5|200|
-|i|Battleship|It has 6 canons, two in the centre that shoots two big bullet to you. The other canons shoot a small bullet.|Sea Level|
-|i|TRUMP’s flying blue robot|It has 3 fire points, two in the extremes and the main in the centre of the ship. The extreme canons shoot a burst of small bullets. The main canon shoot 4 big bullets to you.|Sea Level|
-|i|Boss firs part|Composed for 6 two canon turrets and three more canons (each one whit two vents). These shoot burst of two bug bullets with high cadence|Sea Level|
-|i|Boos Second part|There are two two canon turrets, two canons (each one whit two vents) and finally a kind of cross which has three fire points. Each one whit two vents and shoot bursts of 3 small bullets.|Sea Level|
-|i|Boss third part|A structure that has three fire points, the main canon in the centre and two more in the laterals. The main shoots bursts of four big bullets and the other two shoot big bullets too but in bursts of 2.|Sea Level|
-|i|Boss final form: Robotic raven|It has five canons in each wing that shoot bursts of 2 small bullets. It does it with a big cadence and very fast. When you destroy these 10 canons you have to beat 5 more. One in the centre of the robotic bird and the other for in the wings top.|Sea Level|
+|i|Metallic hot air balloon|Now this enemy attacks you. It shoots with its 4 canons in burst of two.|Sea Level|25|500|
+|i|Zeppelin shaped bomb|This enemy acts like a collide object|Sea Level|5|200|
+|i|Canon cylindrical turret|It follows your movement and shoots one bullet to you.|Sea Level|2|500|
+|i|Sea turret|It has two canons, they shoot small bullets but a high cadence and they move fast following a circle pattern.|Sea Level|48|2000|
+|i|Zeppelin shaped bomb|This enemy acts like a collide object.|Castle level|1|200|
+|i|Battleship|It has 6 canons, two in the centre that shoots two big bullet to you. The other canons shoot a small bullet.|Sea Level|60|1000|
+|i|TRUMP’s flying blue robot|It has 3 fire points, two in the extremes and the main in the centre of the ship. The extreme canons shoot a burst of small bullets. The main canon shoot 4 big bullets to you.|Sea Level|92|5400|
+|i|Boss First part|Composed for 6 two canon turrets and three more canons (each one whit two vents). These shoot burst of two bug bullets with high cadence|Sea Level|236|8800|
+|i|Boss Second part|There are two two canon turrets, two canons (each one whit two vents) and finally a kind of cross which has three fire points. Each one whit two vents and shoot bursts of 3 small bullets.|Sea Level|165|5000|
+|i|Boss third part|A structure that has three fire points, the main canon in the centre and two more in the laterals. The main shoots bursts of four big bullets and the other two shoot big bullets too but in bursts of 2.|Sea Level|390|15600|
+|i|Boss final form: Robotic raven|It has five canons in each wing that shoot bursts of 2 small bullets. It does it with a big cadence and very fast. When you destroy these 10 canons you have to beat 5 more. One in the centre of the robotic bird and the other for in the wings top.|Sea Level|370|10000|
 
 _MINE LEVEL_
 
@@ -139,37 +139,33 @@ _MAYA LEVEL 1_
 
 |IMAGE|NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
 |------|------|------|------|------|------|
-|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Train/Small%20Helix%20turret.png)|Small Helix turret|It shoots to you a small bullet|Maya Level 1 City Level|  |  |
-|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Castle/air%20ballon%201.png)|Metallic hot air balloon|This enemy attacks you. It shoots with its 4 canons in burst of two.|Maya Level 1 Castle level City level|||
-||1 canon ground cylindrical turret|It follows your movement and shoots one bullet to you|Maya Level 1 Castle level City Level|  |  |
-||Circular red turret|Throw a burst of bullets against you|Maya Level 1|  |  |
-|  |Green human robot|It shoots to you with two shoulder canons and with its two other canons in the arms.|Maya Level 1 Castle level City Level|  |  |
-|  |Bronze TRUMP's robot|It has two different attacks. The first one is far more frequent and it consist of little bullets coming from the robot arms. The second one Is less frequent and comes from turrets on the robot shoulders. This shot is more powerful and has a circle shaped pattern that increases its radius.|Maya Level 1 Castle level|  |  |
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Train/Small%20Helix%20turret.png)|Small Helix turret|It shoots to you a small bullet|Maya Level 1 City Level|1|200|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Castle/air%20ballon%201.png)|Metallic hot air balloon|This enemy attacks you. It shoots with its 4 canons in burst of two.|Maya Level 1 Castle level City level|25|500|
+||Canon ground cylindrical turret|It follows your movement and shoots one bullet to you|Maya Level 1 Castle level City Level|2|500|
+||Circular red turret|Throw a burst of bullets against you|Maya Level 1|10|1000|
+|  |Green human robot|It shoots to you with two shoulder canons and with its two other canons in the arms.|Maya Level 1 Castle level City Level|88|4000|
+|  |Bronze TRUMP's robot|It has two different attacks. The first one is far more frequent and it consist of little bullets coming from the robot arms. The second one Is less frequent and comes from turrets on the robot shoulders. This shot is more powerful and has a circle shaped pattern that increases its radius.|Maya Level 1 Castle level|90|6000|
 ||Zeppelin shaped bomb|This enemy acts like a collide object.|Castle level|5|200|
-| ![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20Level%201/trump_robots.png?raw=true) | Trump robots | They all three come together and they start to shot in the following order: first the red one, then the blue one and finally the bronze one. All of them have same circular pattern repeated twice. First they shot a burst of two row bullets in a semi-circular shape and after that they do the same but with a full circular pattern this time. All bullets come from the two main canons that open up on the front of the robots. Finally they join together and try to attack you with two red missiles but the final boss appears and they disappear.|  |  |  |
-| ![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20Level%201/Big_Head_1.png?raw=true) ![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20Level%201/Big_Head_2.png?raw=true) | Giant Maya Head | He starts shooting at you with eight bullets coming four from each eye. Then he shoots four semi-circular shaped bursts of bullets from his mouth. Then tow little clone heads appear on both sides. They have the same patterns as the big head but with fewer bullets. Next, the big head turns into a stronger one with spikes around his neck which shot three bullets each time. Then he shots six bullets, three from each eye, while throwing cubes to you. This patterns continues until you either kill him or 40 seconds pass.
- |  |  |  |
+| ![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20Level%201/trump_robots.png?raw=true) | Trump robots | They all three come together and they start to shot in the following order: first the red one, then the blue one and finally the bronze one. All of them have same circular pattern repeated twice. First they shot a burst of two row bullets in a semi-circular shape and after that they do the same but with a full circular pattern this time. All bullets come from the two main canons that open up on the front of the robots. Finally they join together and try to attack you with two red missiles but the final boss appears and they disappear.|Maya Level 1| UKN |15000|
+| ![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20Level%201/Big_Head_1.png?raw=true) ![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20Level%201/Big_Head_2.png?raw=true) | Giant Maya Head | He starts shooting at you with eight bullets coming four from each eye. Then he shoots four semi-circular shaped bursts of bullets from his mouth. Then tow little clone heads appear on both sides. They have the same patterns as the big head but with fewer bullets. Next, the big head turns into a stronger one with spikes around his neck which shot three bullets each time. Then he shots six bullets, three from each eye, while throwing cubes to you. This patterns continues until you either kill him or 40 seconds pass.|Maya Level 1| UKN |27000|
 
 _MAYA LEVEL 2_
 
-|IMAGE          |NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
+|IMAGE|NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
 |------|------|------|------|------|------|
-|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/Rectangular%20Turret.png)|Rectangular Turret|It appears whith eleven more and each one shoots a small ball.|Maya Level 2|------|------|
-|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/Big%20Rectangular%20turret%20(one%20fire%20point).png)|Big Rectangular turret (one fire point)|It shoots one small ball. |Maya Level 2|------|------|
-|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/Big%20Rectangular%20turret%20(five%20fire%20points).png)|Big Rectangular turret (five fire points)| It shoots 5 bullets in two bursts. First one shoots three and the second burst shoots the other two bullets.|Maya Level 2|------|------|
-|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/Big%20turrets%20group%20(five%20fire%20points%20first%20combination).png)|Big turrets group (five fire points first combination)|Now they moving around the map and shoot big bullets. They shoots nine in two bursts. First shoot five and second for bullets.|Maya Level 2|------|------|
-|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/Big%20turrets%20group%20(%20two%20one%20fire%20points%20first%20combination).png)|Big turrets group ( two one fire points first combination)|They also moving around like the other combination but, now, the two one fire point turrets shoot four burst of two big bullets each. |Maya Level 2|------|------|
-|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/red_ball.png)|Red ball |-It shoot bursts of one small bullet. Whet is destroyed it shoots a burst of a lot of big bullets in a circle form.|Maya Level 2|------|------|
-|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/Maya%20Turret.png)|Maya turret|It shoots five small bullets aiming you.|Maya Level 2|------|------|
-|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/skull_and_turrets.png)|Skull and two turrets|The two turrets shoot bursts of one or five small bullets. And the skull shoots bursts of two, three and four big bullets.|Maya Level 2|------|------|
-|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/Dragon%20head.png)|Boss form 1|The dragoon head shoots bursts of three and for big bullets. The turrets around it shoots small bullets aiming you. After a few seconds the turrets start moving following a circle pattern.  Then, the velocity of the turrets increase and the dragon head begin to move around the map. |Maya Level 2|------|------|
-|------|Boss Fish form|This form of boss shoots bursts of two and three small bullets and spawns two small balls that explode after a few seconds throwing 4 small bullets  one in each direction. |Maya Level 2|------|------|
-|------|Boss Robot form|Spawn two flying balls that shoot a bursts of two small bullets in a different directions. The robot shoots bursts of three small bullets for each hand.  Also the robot shoots bursts of four bullets in a semicircle form from its stomach.|Maya Level 2|------|------|
-|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/skull_boss.png)|Boss Skull form|From its eyes shoots a bursts of six bullets for each. After from its mouth shoots a two bursts of eight bullets aiming you. Also, from the skull mouth appears three smaller skulls that shoot bursts of small bullets.|Maya Level 2|------|------|
-
-
-
-
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/Rectangular%20Turret.png)|Rectangular Turret|It appears whith eleven more and each one shoots a small ball.|Maya Level 2|8|1000|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/Big%20Rectangular%20turret%20(one%20fire%20point).png)|Big Rectangular turret|It shoots one small ball. |Maya Level 2|8|1000|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/Big%20Rectangular%20turret%20(five%20fire%20points).png)|Big Rectangular turret (five fire points)| It shoots 5 bullets in two bursts. First one shoots three and the second burst shoots the other two bullets.|Maya Level 2|8|1000|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/Big%20turrets%20group%20(five%20fire%20points%20first%20combination).png)|Big turrets group (five fire points first combination)|Now they moving around the map and shoot big bullets. They shoots nine in two bursts. First shoot five and second for bullets.|Maya Level 2|211|2000|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/Big%20turrets%20group%20(%20two%20one%20fire%20points%20first%20combination).png)|Big turrets group ( two one fire points first combination)|They also moving around like the other combination but, now, the two one fire point turrets shoot four burst of two big bullets each. |Maya Level 2|211|2000|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/red_ball.png)|Red ball |It shoot bursts of one small bullet. Whet is destroyed it shoots a burst of a lot of big bullets in a circle form.|Maya Level 2|10|800|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/Maya%20Turret.png)|Maya turret|It shoots five small bullets aiming you.|Maya Level 2| UKN | UKN |
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/skull_and_turrets.png)|Skull and two turrets|The two turrets shoot bursts of one or five small bullets. And the skull shoots bursts of two, three and four big bullets.|Maya Level 2|266|12000|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/Dragon%20head.png)|Boss form 1|The dragoon head shoots bursts of three and for big bullets. The turrets around it shoots small bullets aiming you. After a few seconds the turrets start moving following a circle pattern.  Then, the velocity of the turrets increase and the dragon head begin to move around the map. |Maya Level 2| UKN |11600|
+|------|Boss Fish form|This form of boss shoots bursts of two and three small bullets and spawns two small balls that explode after a few seconds throwing 4 small bullets  one in each direction. |Maya Level 2| UKN |7900|
+|------|Boss Robot form|Spawn two flying balls that shoot a bursts of two small bullets in a different directions. The robot shoots bursts of three small bullets for each hand.  Also the robot shoots bursts of four bullets in a semicircle form from its stomach.|Maya Level 2| UKN | UKN |
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/skull_boss.png)|Boss Skull form|From its eyes shoots a bursts of six bullets for each. After from its mouth shoots a two bursts of eight bullets aiming you. Also, from the skull mouth appears three smaller skulls that shoot bursts of small bullets.|Maya Level 2| UKN |6000|
+|i|Drake final form|The drake moves all along the screen, shooting from his mouth a burst of energy balls in all directions.|Maya Level 2| UKN |10000|
 
 
 _MAYA'S FINAL LEVEL_
