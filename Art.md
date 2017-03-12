@@ -19,7 +19,7 @@ On the next lines we’ll describe each level style in order to understand how t
 
 This level uses some warm colours but grey and green predominate in all the level. In general, the colours doesn’t have a lot of contrast. 
 
-The game follows a medieval theme so it has a lot of traditional elements such as a castle with its walls, soldiers, paths, and grass among other things. They game starts in a path that goes through the grass, trees and a river and leads you to the main area which is the castle. The boss also uses the same them as it is represented as a giant knight with a shield and a lance. 
+The level follows a medieval theme so it has a lot of traditional elements such as a castle with its walls, soldiers, paths, and grass among other things. You start in a path that goes through the grass, trees and a river and leads you to the main area which is the castle. The boss also uses the same theme as it is represented as a giant knight with a shield and a lance. 
 
 ![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Art/Castle_Level.PNG?raw=true)
 ![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Art/Soldiers.PNG?raw=true)
@@ -28,7 +28,7 @@ The game follows a medieval theme so it has a lot of traditional elements such a
 
 The main colours here are green and brown and there’s a lot of contrast between the background and the enemies.  
 
-This is one of the levels that combine a natural environment along with industrial elements that appear under the trees as you move forward through the level. There’s also a lot of contrast between the boss and the forest as the boss is a giant red robot that has nothing to do with the forest.
+This is one of the levels that combine a natural environment along with industrial elements that appear under the trees as you move forward through the level. There’s also a lot of contrast between the boss and the forest as the boss is a giant red robot that has nothing to do with the landscape.
 
 ![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Art/Forest_Level.PNG?raw=true)
 
@@ -46,6 +46,7 @@ The main colours are blue and grey with low saturation and similar tones. In thi
 
 This level also follows a futuristic naval style with mechanical ships and futuristic robots as the second form of the boss which is a giant robotic bird. 
 
+![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Art/sea_level_screenshot.png?raw=true)
 
 ### Mine level
 
@@ -67,7 +68,7 @@ It has a monochromatic palette and main colour is grey with a green and brown to
 
 ### Maya final level
 
-This level has two main parts, in part one all is low saturated and has some tones in brown and a red is quite predominant. In the second one, the colours are monochromatic with a blue tone that tends to go darker. This makes a lot of contrast with the enemy and the player understands that this is the final stage. 
+This level has two main parts, in part one all is low saturated and has some tones in brown and a red is quite predominant. In the second one, the colours are monochromatic with a blue tone that tends to go darker. This makes a lot of contrast with the enemies and the player understands that this is the final stage. 
 
 ![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Art/mina_turret.PNG?raw=true)
 ![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Art/gun21.png?raw=true)
