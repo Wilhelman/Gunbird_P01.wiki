@@ -66,7 +66,7 @@ _CASTLE LEVEL_
 
 |IMAGE|NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
 |------|------|------|------|------|------|
-|<img src="https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Castle/air%20ballon%201.png?raw=true" width="5000">) |   Metallic hot air balloon|This enemy attacks you. It shoots with its 4 canons in burst of two.| Castle level City level|25|500|
+|<img src="https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Castle/air%20ballon%201.png?raw=true" width="2500">) |   Metallic hot air balloon|This enemy attacks you. It shoots with its 4 canons in burst of two.| Castle level City level|25|500|
 |i|4 canon ground turret.|It’s a not-moving turret with 4 canons that rotate while shooting bullets in a flower based pattern.|Castle level|
 |i|2 canon ground turret|It’s a not-moving turret with 2 canons located in the castle walls. It follows your movement but doesn’t do anything (castle level)|Castle level|
 |i|1 canon ground cylindrical turret|It follows your movement and shoots one bullet to you.|Castle level City Level Maya Level 1|
