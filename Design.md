@@ -165,6 +165,8 @@ _MAYA LEVEL 2_
 |------|Boss Fish form|This form of boss shoots bursts of two and three small bullets and spawns two small balls that explode after a few seconds throwing 4 small bullets  one in each direction. |Maya Level 2| UKN |7900|
 |------|Boss Robot form|Spawn two flying balls that shoot a bursts of two small bullets in a different directions. The robot shoots bursts of three small bullets for each hand.  Also the robot shoots bursts of four bullets in a semicircle form from its stomach.|Maya Level 2| UKN | UKN |
 |![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/skull_boss.png)|Boss Skull form|From its eyes shoots a bursts of six bullets for each. After from its mouth shoots a two bursts of eight bullets aiming you. Also, from the skull mouth appears three smaller skulls that shoot bursts of small bullets.|Maya Level 2| UKN |6000|
+|i|Boss Tanookie form| UKN |Maya Level 2| UKN |12000|
+|i|Boss Eye form| UKN |Maya Level 2| UKN | UKN |
 |i|Drake final form|The drake moves all along the screen, shooting from his mouth a burst of energy balls in all directions.|Maya Level 2| UKN |10000|
 
 
