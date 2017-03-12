@@ -37,6 +37,3 @@ _Termens Vázquez, Ariadna's responsability and Github account_
 * [UI](https://github.com/Wilhelman/Gunbird_P01/wiki/UI)
 * [Audio](https://github.com/Wilhelman/Gunbird_P01/wiki/Audio)
 * [Art](https://github.com/Wilhelman/Gunbird_P01/wiki/Art)
-
-We don't own any information, images or other things available here. The game is a property of Psyko and we don't intend to earn any kind of income with this. Feel free to use it and...
-Other wikis: 
