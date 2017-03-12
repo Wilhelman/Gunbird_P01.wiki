@@ -117,7 +117,6 @@ _SEA LEVEL_
 |i|Zeppelin shaped bomb|This enemy acts like a collide object|Sea Level|5|200|
 |i|Canon cylindrical turret|It follows your movement and shoots one bullet to you.|Sea Level|2|500|
 |i|Sea turret|It has two canons, they shoot small bullets but a high cadence and they move fast following a circle pattern.|Sea Level|48|2000|
-|i|Zeppelin shaped bomb|This enemy acts like a collide object.|Castle level|1|200|
 |i|Battleship|It has 6 canons, two in the centre that shoots two big bullet to you. The other canons shoot a small bullet.|Sea Level|60|1000|
 |i|TRUMP’s flying blue robot|It has 3 fire points, two in the extremes and the main in the centre of the ship. The extreme canons shoot a burst of small bullets. The main canon shoot 4 big bullets to you.|Sea Level|92|5400|
 |i|Boss First part|Composed for 6 two canon turrets and three more canons (each one whit two vents). These shoot burst of two bug bullets with high cadence|Sea Level|236|8800|
