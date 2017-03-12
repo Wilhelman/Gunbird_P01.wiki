@@ -151,13 +151,13 @@ _MAYA LEVEL 2_
 
 |IMAGE|NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
 |------|------|------|------|------|------|
-|BJHFJHS|Rectangular Turret|It appears whith eleven more and each one shoots a small ball.|Maya Level 2|------|------|
-|fwqf-|Big Rectangular turret (one fire point)|It shoots one small ball. |Maya Level 2|------|------|
-|------|Big Rectangular turret (five fire points)| It shoots 5 bullets in two bursts. First one shoots three and the second burst shoots the other two bullets.|Maya Level 2|------|------|
-|------|Big turrets group (five fire points first combination)|Now they moving around the map and shoot big bullets. They shoots nine in two bursts. First shoot five and second for bullets.|Maya Level 2|------|------|
-|awf|Big turrets group ( two one fire points first combination)|They also moving around like the other combination but, now, the two one fire point turrets shoot four burst of two big bullets each. |Maya Level 2|------|------|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/torre%20rectangular%20a%C3%AFllada.png)|Rectangular Turret|It appears whith eleven more and each one shoots a small ball.|Maya Level 2|------|------|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/Torreta%20rectanguilar%20gran%201%20bola.png)|Big Rectangular turret (one fire point)|It shoots one small ball. |Maya Level 2|------|------|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/Torreta%20rectangular%20gran%205%20boles.png)|Big Rectangular turret (five fire points)| It shoots 5 bullets in two bursts. First one shoots three and the second burst shoots the other two bullets.|Maya Level 2|------|------|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/vonstrucci%C3%B3%20de%203%20(5%20boles%20primer).png)|Big turrets group (five fire points first combination)|Now they moving around the map and shoot big bullets. They shoots nine in two bursts. First shoot five and second for bullets.|Maya Level 2|------|------|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/Construcci%C3%B3%20de%203%20(1%20bola%20primer).png)|Big turrets group ( two one fire points first combination)|They also moving around like the other combination but, now, the two one fire point turrets shoot four burst of two big bullets each. |Maya Level 2|------|------|
 |------|Red ball |-It shoot bursts of one small bullet. Whet is destroyed it shoots a burst of a lot of big bullets in a circle form.|Maya Level 2|------|------|
-|------|Maya turret|It shoots five small bullets aiming you.|Maya Level 2|------|------|
+|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/Torreta%20maya%20aillada.png)|Maya turret|It shoots five small bullets aiming you.|Maya Level 2|------|------|
 |------|Skull and two turrets|The two turrets shoot bursts of one or five small bullets. And the skull shoots bursts of two, three and four big bullets.|Maya Level 2|------|------|
 |------|Boss form 1|The dragoon head shoots bursts of three and for big bullets. The turrets around it shoots small bullets aiming you. After a few seconds the turrets start moving following a circle pattern.  Then, the velocity of the turrets increase and the dragon head begin to move around the map. |Maya Level 2|------|------|
 |------|Boss Fish form|This form of boss shoots bursts of two and three small bullets and spawns two small balls that explode after a few seconds throwing 4 small bullets  one in each direction. |Maya Level 2|------|------|
