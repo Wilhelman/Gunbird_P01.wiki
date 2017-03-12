@@ -181,11 +181,11 @@ _MAYA'S FINAL LEVEL_
 |![trump03](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Final%20Maya%20Level/trumpRobot03.png?raw=true)|Trump's Mecha-Robot Phase 3|This is one of the hardest phase, the robot will grow up and two machineguns will appear in each side of the robot. Not only the machineguns will shoot you, there are some little turrets in the structs so there will be shots from all the places.|Maya's final stage|5000|170|
 |<img src="https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Final%20Maya%20Level/trumpRobot04.png?raw=true" width="5000">|Trump's Mecha-Robot Phase 4|Now the robot will gain a lot of movility. The fire power in this phase is decreased but some little Trump's robots will appear.|Maya's final stage|5000|170|
 |<img src="https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Final%20Maya%20Level/trumpRobot05.png?raw=true" width="5000">|Trump's Mecha-Robot Phase 5|The hardest phases is kind like the third one but with even more power shot. Now the struct will have turrets that spread balls in all directions.|Maya's final stage|10000|170|
-|i|Seal|mimimi|Maya's final stage|10000|165|
-|i|Spike Ball|mimimi|Maya's final stage|5000|255|
-|i|Pillar|mimimi|Maya's final stage|0|170|
-|i|Birds|mimimi|Maya's final stage|2000|20|
-|i|Alter|mimimi|Maya's final stage|32000|350|
+|i|Pillar|The pillar will spread balls all along the screen spinning around and shooting in all directions. Against the pillar you will have to deal with some _Maya Balls_ that will spawn every second to help the Pillar.|Maya's final stage|10000|165|
+|i|Paper Spike Balls|This is the first invocation and is probably the strongest one because of his resistance. Both spike balls will move around all the screen being a really trouble to deal with.|Maya's final stage|5000|255|
+|i|Paper Pillar|The second invocation of Alter, is kind like the _Spike balls_ with the diference that this pillar will shoot triple energy balls in your area.|Maya's final stage|0|170|
+|i|Paper Birds|After you defeat the _Paper Pillar_ and the _Paper Spike Balls_, Alter will invoke this _Paper Birds_ all the time. There are five birds that will shoot you, the good thing is that they have very low hitpoints so you can focus them and easily destroy them.|Maya's final stage|2000|20|
+|i|Alter|Alter is one of the hardests bosses in the game. He will invoke paper creatures that will try to help his master. Alter will move all around the screen teleporting himself and shooting with his staff. The shots scattered all over the screen so is very hard to avoid all the energy balls.|Maya's final stage|32000|350|
 
 
 ***
