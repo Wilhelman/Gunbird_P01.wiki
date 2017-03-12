@@ -37,6 +37,7 @@ You will be on de skin of the character of your election and fight for been able
 |Ash|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Narrative/gb2a.png?raw=true)|He is a 28 years old man from Germany who turns out to be a pedophile. He takes a disturbing interest in Marion if you choose them in the two player mode.|
 |Tetsu|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Narrative/gb2t.png?raw=true)|He is approximately 60 years old martial arts master from Japan. He is homosexual and does not hide it, he even calls himself a “faggot”. He was in love with Sabu, one of his students, until his death. His motivation on getting the mirror it is to wish him to come back to life.|
 |The Trump|![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Narrative/1647651-gunbird_trump.png?raw=true)|They are a group of three pirates formed by a woman as the leader, a maculate and strong man who is apparently an idiot, and a thin smart guy. They are from England, her name is Rouge, the stronger man is Claude and the last one is Ace.|
+|Alter|<img src="https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Final%20Maya%20Level/Alter.png" width="1000">|He is the genie of the mirror and concedes the wishes to the characters|
 
 ***
 
