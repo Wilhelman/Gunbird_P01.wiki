@@ -147,6 +147,13 @@ _MAYA LEVEL 1_
 | ![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20Level%201/Big_Head_1.png?raw=true) ![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20Level%201/Big_Head_2.png?raw=true) | Giant Maya Head | He starts shooting at you with eight bullets coming four from each eye. Then he shoots four semi-circular shaped bursts of bullets from his mouth. Then tow little clone heads appear on both sides. They have the same patterns as the big head but with fewer bullets. Next, the big head turns into a stronger one with spikes around his neck which shot three bullets each time. Then he shots six bullets, three from each eye, while throwing cubes to you. This patterns continues until you either kill him or 40 seconds pass.
  |  |  |  |
 
+_MAYA LEVEL 2_
+
+|IMAGE|NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
+|------|------|------|------|------|------|
+|BJHFJHS|Rectangular Turret|It appears whith eleven more and each one shoots a small ball.|Maya Level 2|------|------|
+|fwqf-|Big Rectangular turret (one fire point)|------|------|------|------|
+
 _MAYA'S FINAL LEVEL_
 
 |IMAGE|NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
