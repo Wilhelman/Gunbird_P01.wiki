@@ -1,15 +1,15 @@
 ## **Index**
 
 * [Narrative structure](https://github.com/Wilhelman/Gunbird_P01/wiki/Design#narrative-structure)
-    ** [Diagram Individual Mode](https://github.com/Wilhelman/Gunbird_P01/wiki/Design#diagram-individual-mode)
-    ** [Diagram cooperative Mode](https://github.com/Wilhelman/Gunbird_P01/wiki/Design#diagram-cooperative-mode)
+    * [Diagram Individual Mode](https://github.com/Wilhelman/Gunbird_P01/wiki/Design#diagram-individual-mode)
+    * [Diagram cooperative Mode](https://github.com/Wilhelman/Gunbird_P01/wiki/Design#diagram-cooperative-mode)
 * [Characters](https://github.com/Wilhelman/Gunbird_P01/wiki/Design#characters)
 * [Anlysis of each level](https://github.com/Wilhelman/Gunbird_P01/wiki/Design#analysis-of-each-level)
     * [Difficulty](https://github.com/Wilhelman/Gunbird_P01/wiki/Design#difficulty)
     * [Items](https://github.com/Wilhelman/Gunbird_P01/wiki/Design#items)
     * [Enemies and bosses](https://github.com/Wilhelman/Gunbird_P01/wiki/Design#enemies-and-bosses)
 * [Gameplay](https://github.com/Wilhelman/Gunbird_P01/wiki/Design#gameplay)
-* Tips and useful mechanical knowledge
+* [Tips and useful mechanical knowledge](https://github.com/Wilhelman/Gunbird_P01/wiki/Design#tips-and-useful-mechanical-knowledge)
 * [Controls](https://github.com/Wilhelman/Gunbird_P01/wiki/Design#controls)
 
 
