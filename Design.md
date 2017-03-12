@@ -1,13 +1,16 @@
 ## **Index**
 
 * [Narrative structure](https://github.com/Wilhelman/Gunbird_P01/wiki/Design#narrative-structure)
-* Characters
-* Analysis of each level
-    * Items
-    * Enemies and bosses
+    ** [Diagram Individual Mode](https://github.com/Wilhelman/Gunbird_P01/wiki/Design#diagram-individual-mode)
+    ** [Diagram cooperative Mode](https://github.com/Wilhelman/Gunbird_P01/wiki/Design#diagram-cooperative-mode)
+* [Characters](https://github.com/Wilhelman/Gunbird_P01/wiki/Design#characters)
+* [Anlysis of each level](https://github.com/Wilhelman/Gunbird_P01/wiki/Design#analysis-of-each-level)
+    * [Difficulty](https://github.com/Wilhelman/Gunbird_P01/wiki/Design#difficulty)
+    * [Items](https://github.com/Wilhelman/Gunbird_P01/wiki/Design#items)
+    * [Enemies and bosses](https://github.com/Wilhelman/Gunbird_P01/wiki/Design#enemies-and-bosses)
+* [Gameplay](https://github.com/Wilhelman/Gunbird_P01/wiki/Design#gameplay)
 * Tips and useful mechanical knowledge
-* Controls
-
+* [Controls](https://github.com/Wilhelman/Gunbird_P01/wiki/Design#controls)
 
 
 
@@ -225,7 +228,7 @@ She'll attack with his staff as a _special attack_ dealing a huge damage althoug
 ![Tetsu_profile](http://oi67.tinypic.com/2cifbdx.jpg)    ![tetsu_gameplay](http://oi67.tinypic.com/1zv8u21.jpg)
 
 
-Tips and useful mechanical knowledge:
+## Tips and useful mechanical knowledge:
 
 1. Every coin that you introduce to the game will give you three lives and one bullet of any enemy will less you one, so you have to play very carefully!
 
