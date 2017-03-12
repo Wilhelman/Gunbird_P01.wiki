@@ -45,13 +45,29 @@ _Voices_:
 * MARION (Special Attack - Bomb) “Wind shaver”
 * VALNUS (Special Attack - Bomb) “Valnus baster”
 * YUAN-NANG (Special Attack - Bomb) “Bunshiin”
+* TETSU (Special Attack - Bomb) “Kuraiyagare”
+* ASH (Power Up) “Pawaa appu da”
+* MARION (Power Up) “Pawaa aappu”
+* VALNUS (Power Up) “Pawaa appu nari”
+* YUAN-NANG (Power Up) “Pawaa aappu”
+* TETSU (Power Up) “Pawaa appu dei”
+* ASH (Limit Power Up) “Iizo”
+* MARION (Limit Power Up) “Oomouke”
+* VALNUS (Limit Power Up) “Hahhahhaha”
+* YUAN-NANG (Limit Power Up) “Manzoku aru”
+* TETSU (Limit Power Up) “Jijii kangeki”
+* ASH (Is Hit) “Aaaa”
+* MARION (Is Hit) “Waa”
+* VALNUS (Is Hit) “Waa”
+* YUAN-NANG (Is Hit) “Aaa”
+* TETSU (Is Hit) “Waaa”
 *
 *
 *
 *
 *
-*
-*
+
+
 
 
 _Sound FX_: 
