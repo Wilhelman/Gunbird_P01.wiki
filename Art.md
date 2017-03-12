@@ -69,4 +69,7 @@ It has a monochromatic palette and main colour is grey with a green and brown to
 
 This level has two main parts, in part one all is low saturated and has some tones in brown and a red is quite predominant. In the second one, the colours are monochromatic with a blue tone that tends to go darker. This makes a lot of contrast with the enemy and the player understands that this is the final stage. 
 
+![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Art/mina_turret.PNG?raw=true)
+![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Art/gun21.png?raw=true)
+
 
