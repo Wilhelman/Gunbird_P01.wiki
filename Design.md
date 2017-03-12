@@ -130,6 +130,20 @@ _MINE LEVEL_
 |![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Mine/MineBoss_1.png?raw=true)|Mine boss form 1|This boss appears form above the ground. First, it shoots you with a two bullet shot from his centre four times, the eight bullets disappear on both sides of the screen in groups of four. Then he starts to throw bigger bullets form each side, one per shot along with two bullets form the centre, all of them go straight to you. After that, two other canons appear on each side in the back and shoot you with two bullets each times combined with the other canon shots all at the same time. This shooting is repeated until two hole canons appear on the front of the ship. They rotate while shooting you (and move forwards and backwards) with one big bullet each time along with the other canons. |Mine|8000|140|
 |![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Mine/frisbee%204.png?raw=true) ![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Mine/boss_2_mine.PNG?raw=true)|Mine boss form 2|The ship explodes and splits in two revealing a jet propelled humanoid robot inside. The robot begins to fly and starts his attack. He shoots from his head two row of big bullets in a semicircle shape that increases its radius as it gets closer to you combined then with two three bullet shots form his arms. Then, he flies away and sends eight platter shaped robots that act like collide objects without attacking you. Once you either kill or pass them the robot gets back and starts again. This process is repeated four times if you don’t kill the boss. |Mine|15000|140|
 
+_MAYA LEVEL 1_
+
+|IMAGE|NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
+|------|------|------|------|------|------|
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  |  |  |  |
+
 _MAYA'S FINAL LEVEL_
 
 |IMAGE|NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
