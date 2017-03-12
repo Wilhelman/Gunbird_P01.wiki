@@ -3,8 +3,8 @@
 * Narrative structure
 * Characters
 * Analysis of each level
-* Items
-* Enemies and bosses
+    * Items
+    * Enemies and bosses
 * Tips and useful mechanical knowledge
 * Controls
 
