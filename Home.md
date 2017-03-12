@@ -1,5 +1,5 @@
 
-![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/logo_forzen_sloth.png?raw=true)
+![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/FrozenSlothStudios%20Logo/logo_forzen_sloth.png?raw=true)
 
 # **Gunbird**
 
