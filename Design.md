@@ -70,7 +70,7 @@ _CASTLE LEVEL_
 |i|4 canon ground turret.|It’s a not-moving turret with 4 canons that rotate while shooting bullets in a flower based pattern.|Castle level|
 |i|2 canon ground turret|It’s a not-moving turret with 2 canons located in the castle walls. It follows your movement but doesn’t do anything (castle level)|Castle level|
 |i|1 canon ground cylindrical turret|It follows your movement and shoots one bullet to you.|Castle level City Level Maya Level 1|
-|i|Zeppelin shaped bomb|This enemy acts like a collide object.|Castle level|5|200|
+|i|Zeppelin shaped bomb|This enemy acts like a collide object.|Castle level City Level Sea Level Maya Level 1|5|200|
 |![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Castle/Green%20human%20robot.png)|Green human robot|It shoots to you with two shoulder canons and with its two other canons in the arms.|Castle level City Level Maya Level 1|240|4000|
 |i|Bronze TRUMP's robot|It has two different attacks. The first one is far more frequent and it consist of little bullets coming from the robot arms. The second one Is less frequent and comes from turrets on the robot shoulders. This shot is more powerful and has a circle shaped pattern that increases its radius.|Castle level|240|4000|
 |i|Boss mechanical turret (form 1)|It shoots in three different ways. 1. A grey ring shoots a lot of small bullets that follow you. 2. The two central canon fire two big bullets each time. 3. Two lateral canons shoot big bullets in diagonal.|Castle level|UKN|400|
@@ -84,7 +84,6 @@ _FOREST LEVEL_
 |![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Forest/Fix%20red%20turret.png)|Fix red turret|It’s a not-moving turret. It has a multiple canon and it shoots small bullets.|Forest Level|
 |![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Forest/Flying%20robotic%20ship.png)|Flying robotic TRUMP'S ship|It has two lateral canons which shoots small bullets in circle form.|Forest Level|
 |![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Forest/Mini%20red%20turret.png)|Mini red turret|Shoots you a small bullet.|Forest Level|
-|i|Zeppelin shaped bomb|This enemy acts like a collide object.|Castle level|5|200|
 |![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Forest/Orange%20TRUMP%E2%80%99s%20robot.png)|Orange TRUMP’s robot|It has 4 canons, two multiple canons in its (?) arms and two more in its shoulders. The arms canons shoot forward three small bullets and the two others shoot three big bullets in diagonal.|Forest Level|
 |i|Helix turret|It has one canon and shots to you 1 bullet.|Forest Level|
 |i|Boss Mechanic Tank (Form 1)|It has 3 fire points. The main canon is in the centre of the tank. It shoots burst in fan form. The two other canons are in the each side. It has 5 canons and shoot aiming you.|Forest Level|
