@@ -149,7 +149,7 @@ _MAYA LEVEL 1_
 
 _MAYA LEVEL 2_
 
-|IMAGE|NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
+|IMAGE          |NAME|DESCRIPTION|STAGES|SCORE POINTS|HIT POINTS|
 |------|------|------|------|------|------|
 |![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/Rectangular%20Turret.png)|Rectangular Turret|It appears whith eleven more and each one shoots a small ball.|Maya Level 2|------|------|
 |![](https://github.com/Wilhelman/Gunbird_P01/blob/master/Wiki%20material/Design/Maya%20level%202/Big%20Rectangular%20turret%20(one%20fire%20point).png)|Big Rectangular turret (one fire point)|It shoots one small ball. |Maya Level 2|------|------|
