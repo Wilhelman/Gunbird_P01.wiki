@@ -40,5 +40,3 @@ _Termens Vázquez, Ariadna's responsability and Github account_
 * [UI](https://github.com/Wilhelman/Gunbird_P01/wiki/UI)
 * [Audio](https://github.com/Wilhelman/Gunbird_P01/wiki/Audio)
 * [Art](https://github.com/Wilhelman/Gunbird_P01/wiki/Art)
-
-Note: You can find all the references used here.
